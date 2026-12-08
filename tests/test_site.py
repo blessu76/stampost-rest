@@ -249,3 +249,14 @@ class SiteTests(unittest.TestCase):
                 ledger.write_text(json.dumps({"dated": day, "queued": day}))
                 with self.assertRaisesRegex(ValueError, "one entry per calendar day"):
                     site.expected_files()
+
+    def test_shipped_journal_publishes_only_the_first_entry(self):
+        posts, ledger = site.journal_data()
+        self.assertEqual(list(ledger), ["the-first-envelope"])
+        self.assertEqual(site.journal_content.next_post(posts, ledger, ledger["the-first-envelope"]), None)
+        sections = site.journal_content.sections(ledger)
+        self.assertEqual(list(sections), ["journal/the-first-envelope/"])
+        listing = (site.PUBLIC / "journal/index.html").read_text(encoding="utf-8")
+        self.assertIn('href="/journal/the-first-envelope/"', listing)
+        self.assertNotIn("a-gold-letter", listing)
+        self.assertTrue((site.PUBLIC / "journal/the-first-envelope/index.html").is_file())
