@@ -3,9 +3,9 @@
   "editions": {
     "en": {
       "title": "A gold letter on the sorting desk",
-      "summary": "A gold letter doubles the score of the batch it joins.",
+      "summary": "Any batch with a gold letter in it scores double.",
       "paragraphs": [
-        "A gold letter matches any stamp. It stays where it arrives; it joins the leading batch only when it falls within the run of gold or the leading stamp, linking the two batches it separates, and doubles that batch's score before combo and Fever multipliers. If only gold letters are waiting, any stamp button sends them.",
+        "A gold letter matches any stamp. When it sits between letters with the same stamp, it links them into one batch. Any batch with a gold letter scores double, before combo and Fever multipliers. If only gold letters are waiting, any stamp button sends them.",
         "Deliver 18 letters to start six seconds of Fever. Batches earn double points during that window. Watch the head of the queue as the deliveries speed up."
       ],
       "copy_review": "pending"
@@ -14,7 +14,7 @@
       "title": "분류대에 황금 편지가 도착했어요",
       "summary": "황금 편지는 그 편지가 포함된 묶음의 점수를 두 배로 올려요.",
       "paragraphs": [
-        "황금 편지는 어떤 도장에도 맞아요. 황금 편지는 도착한 자리에 그대로 있고, 맨 앞부터 이어지는 「황금 또는 맨 앞 도장」 범위 안에 있을 때만 그 묶음에 들어가 끊긴 두 묶음을 잇고, 콤보와 피버 배수를 적용하기 전에 그 묶음 점수를 두 배로 올려요. 황금 편지만 남았다면 아무 도장 버튼이나 눌러 보내세요.",
+        "황금 편지는 어떤 도장에도 맞아요. 같은 도장 편지 사이에 끼면 두 묶음을 하나로 이어 줘요. 황금 편지가 든 묶음은 콤보와 피버 배수를 적용하기 전에 점수가 두 배가 돼요. 황금 편지만 남았다면 아무 도장 버튼이나 눌러 보내세요.",
         "편지 18장을 보내면 6초 동안 피버가 켜지고 묶음 점수가 두 배가 돼요. 편지가 더 빠르게 도착하니 줄 맨 앞을 살펴보세요."
       ],
       "copy_review": "pending"
@@ -23,7 +23,7 @@
       "title": "金の手紙が仕分け台に届きました",
       "summary": "金の手紙を含む束はスコアが2倍になります。",
       "paragraphs": [
-        "金の手紙はどのスタンプにも合います。金の手紙は届いた場所にとどまり、先頭から続く「金の手紙か先頭のスタンプ」の範囲に入っているときだけその束に加わって、分かれていた二つの束をつなぎ、コンボとフィーバーの倍率をかける前の得点を2倍にします。金の手紙だけなら、どのスタンプボタンでも送れます。",
+        "金の手紙はどのスタンプにも合います。同じスタンプの手紙の間に入ると、二つの束を一つにつなぎます。金の手紙を含む束は、コンボとフィーバーの倍率をかける前の得点が2倍になります。金の手紙だけなら、どのスタンプボタンでも送れます。",
         "18通送るとフィーバーが6秒間続き、その間は束の得点が2倍になります。手紙が速く届くので、列の先頭に注目しましょう。"
       ],
       "copy_review": "pending"
@@ -32,7 +32,7 @@
       "title": "分揀台上的金色信件",
       "summary": "含有金色信件的整疊信可以獲得雙倍分數。",
       "paragraphs": [
-        "金色信件可以搭配任何印章。金色信件會留在它到達的位置，只有在從最前面連續的「金色信件或最前面的印章」範圍內時，才會加入那一疊信，把斷開的兩疊連接起來，並在套用連擊和狂熱倍率前讓整疊分數加倍。如果只剩金色信件，點任一印章按鈕就能寄出。",
+        "金色信件可以搭配任何印章。夾在相同印章的信之間時，能把兩疊信連成一疊。含有金色信件的整疊信，在套用連擊和狂熱倍率前分數加倍。如果只剩金色信件，點任一印章按鈕就能寄出。",
         "寄出 18 封信後，狂熱會持續 6 秒，這段時間的整疊分數加倍。到件速度變快時，記得留意隊伍最前端。"
       ],
       "copy_review": "pending"
@@ -41,7 +41,7 @@
       "title": "Una carta dorada llega a la mesa",
       "summary": "Una carta dorada duplica la puntuación del lote en el que va.",
       "paragraphs": [
-        "La carta dorada combina con cualquier sello. Se queda donde llega; solo se une al lote del principio de la fila cuando cae dentro de la racha de doradas o del sello del principio, enlazando los dos lotes que separa, y duplica los puntos de ese lote antes de aplicar los multiplicadores de combo y fiebre. Si solo quedan cartas doradas, puedes enviarlas con cualquier botón de sello.",
+        "La carta dorada combina con cualquier sello. Si queda entre cartas con el mismo sello, las une en un solo lote. Un lote con una carta dorada vale el doble antes de aplicar los multiplicadores de combo y fiebre. Si solo quedan cartas doradas, puedes enviarlas con cualquier botón de sello.",
         "Envía 18 cartas para activar seis segundos de fiebre. Durante ese tiempo, los lotes valen el doble. Vigila el principio de la fila cuando se aceleren las llegadas."
       ],
       "copy_review": "pending"
@@ -50,7 +50,7 @@
       "title": "Uma carta dourada na mesa de triagem",
       "summary": "Uma carta dourada dobra os pontos do lote em que ela está.",
       "paragraphs": [
-        "A carta dourada combina com qualquer carimbo. Ela fica onde chega; só entra no lote da frente da fila quando cai dentro da sequência de douradas ou do carimbo da frente, ligando os dois lotes que separa, e dobra a pontuação desse lote antes dos multiplicadores de combo e febre. Se só houver cartas douradas, qualquer botão de carimbo serve para enviá-las.",
+        "A carta dourada combina com qualquer carimbo. Se ficar entre cartas com o mesmo carimbo, ela as junta em um só lote. Um lote com carta dourada vale o dobro antes dos multiplicadores de combo e febre. Se só houver cartas douradas, qualquer botão de carimbo serve para enviá-las.",
         "Envie 18 cartas para ativar seis segundos de febre. Nesse período, os lotes valem o dobro. Observe a frente da fila enquanto as entregas ficam mais rápidas."
       ],
       "copy_review": "pending"
@@ -59,7 +59,7 @@
       "title": "Une lettre dorée sur le bureau de tri",
       "summary": "Une lettre dorée double les points du lot dont elle fait partie.",
       "paragraphs": [
-        "La lettre dorée s’associe à n’importe quel tampon. Elle reste là où elle arrive ; elle ne rejoint le lot en tête de file que lorsqu’elle se trouve dans la suite de dorées ou du tampon de tête, reliant les deux lots qu’elle sépare, et double les points de ce lot avant l’application des multiplicateurs de combo et de fièvre. S’il ne reste que des lettres dorées, envoyez-les avec n’importe quel bouton de tampon.",
+        "La lettre dorée s’associe à n’importe quel tampon. Placée entre des lettres portant le même tampon, elle les réunit en un seul lot. Un lot qui contient une lettre dorée vaut le double, avant l’application des multiplicateurs de combo et de fièvre. S’il ne reste que des lettres dorées, envoyez-les avec n’importe quel bouton de tampon.",
         "Expédiez 18 lettres pour déclencher six secondes de fièvre. Les lots valent le double pendant ce laps de temps. Gardez un œil sur la tête de file lorsque les lettres arrivent plus vite."
       ],
       "copy_review": "pending"
@@ -68,7 +68,7 @@
       "title": "Ein goldener Brief auf dem Sortiertisch",
       "summary": "Ein goldener Brief verdoppelt die Punkte des Stapels, in dem er liegt.",
       "paragraphs": [
-        "Ein goldener Brief passt zu jedem Stempel. Er bleibt, wo er ankommt; er gehört nur dann zum vordersten Stapel, wenn er in der Folge aus goldenen Briefen oder dem vordersten Stempel liegt, verbindet so die beiden getrennten Stapel und verdoppelt dessen Punkte, bevor die Kombo- und Fiebermultiplikatoren dazukommen. Warten nur goldene Briefe, kannst du sie mit jeder Stempeltaste abschicken.",
+        "Ein goldener Brief passt zu jedem Stempel. Liegt er zwischen Briefen mit demselben Stempel, verbindet er sie zu einem Stapel. Ein Stapel mit einem goldenen Brief bringt doppelte Punkte, bevor die Kombo- und Fiebermultiplikatoren dazukommen. Warten nur goldene Briefe, kannst du sie mit jeder Stempeltaste abschicken.",
         "Schicke 18 Briefe ab, um sechs Sekunden Fieber zu starten. In dieser Zeit bringen Stapel doppelte Punkte. Achte auf den vordersten Brief, wenn die Zustellungen schneller werden."
       ],
       "copy_review": "pending"
@@ -77,7 +77,7 @@
       "title": "Surat emas di meja sortir",
       "summary": "Surat emas menggandakan skor kelompok yang memuatnya.",
       "paragraphs": [
-        "Surat emas cocok dengan stempel apa pun. Surat emas tetap di tempat kedatangannya; ia hanya ikut dalam kelompok paling depan jika berada dalam rentetan surat emas atau stempel paling depan, menyambung dua kelompok yang terpisah, dan menggandakan skor kelompok itu sebelum pengali kombo dan Fever berlaku. Kalau hanya ada surat emas, tekan tombol stempel mana saja untuk mengirimnya.",
+        "Surat emas cocok dengan stempel apa pun. Jika terselip di antara surat berstempel sama, surat emas menyatukannya menjadi satu kelompok. Kelompok yang memuat surat emas mendapat skor dua kali lipat sebelum pengali kombo dan Fever berlaku. Jika hanya ada surat emas, ketuk tombol stempel mana saja untuk mengirimnya.",
         "Kirim 18 surat untuk memulai enam detik Fever. Selama itu, skor kelompok menjadi dua kali lipat. Perhatikan bagian depan antrean ketika surat tiba lebih cepat."
       ],
       "copy_review": "pending"
@@ -86,7 +86,7 @@
       "title": "จดหมายทองบนโต๊ะคัดแยก",
       "summary": "จดหมายทองทำให้คะแนนของชุดที่มีจดหมายใบนั้นเพิ่มเป็นสองเท่า",
       "paragraphs": [
-        "จดหมายทองเข้ากับตราประทับได้ทุกแบบ จดหมายทองจะอยู่ตรงที่มันมาถึง และจะรวมกับชุดหน้าแถวก็ต่อเมื่อมันอยู่ในช่วงต่อเนื่องของจดหมายทองหรือตราประทับหน้าแถว เชื่อมสองชุดที่ขาดออกจากกัน และเพิ่มคะแนนของชุดนั้นเป็นสองเท่าก่อนใช้ตัวคูณคอมโบและฟีเวอร์ ถ้าเหลือแต่จดหมายทอง ให้แตะปุ่มตราประทับปุ่มไหนก็ได้เพื่อส่ง",
+        "จดหมายทองเข้ากับตราประทับได้ทุกแบบ ถ้าอยู่ระหว่างจดหมายที่มีตราประทับเดียวกัน จะเชื่อมให้เป็นชุดเดียว ชุดที่มีจดหมายทองจะได้คะแนนสองเท่าก่อนใช้ตัวคูณคอมโบและฟีเวอร์ ถ้าเหลือแต่จดหมายทอง ให้แตะปุ่มตราประทับปุ่มไหนก็ได้เพื่อส่ง",
         "ส่งจดหมาย 18 ใบเพื่อเริ่มฟีเวอร์ 6 วินาที ในช่วงนี้คะแนนของชุดจะเพิ่มเป็นสองเท่า คอยดูหน้าแถวเมื่อจดหมายมาถึงเร็วขึ้น"
       ],
       "copy_review": "pending"
@@ -95,7 +95,7 @@
       "title": "Thư vàng trên bàn phân loại",
       "summary": "Một lá thư vàng nhân đôi điểm của lô thư chứa nó.",
       "paragraphs": [
-        "Thư vàng hợp với mọi con dấu. Lá thư vàng ở lại chỗ nó đến; nó chỉ nhập vào lô đầu hàng khi nằm trong chuỗi thư vàng hoặc con dấu đầu hàng, nối hai lô bị tách ra, và nhân đôi điểm của lô đó trước khi tính hệ số combo và Cao trào. Nếu chỉ còn thư vàng, chạm nút con dấu nào cũng gửi được.",
+        "Thư vàng hợp với mọi con dấu. Khi nằm giữa những lá thư cùng con dấu, thư vàng nối chúng thành một lô. Lô có thư vàng được nhân đôi điểm trước khi tính hệ số combo và Cao trào. Nếu chỉ còn thư vàng, chạm nút con dấu nào cũng gửi được.",
         "Gửi 18 lá thư để kích hoạt sáu giây Cao trào. Trong thời gian đó, điểm của mỗi lô được nhân đôi. Hãy để ý đầu hàng khi thư đến nhanh hơn."
       ],
       "copy_review": "pending"
@@ -104,7 +104,7 @@
       "title": "Ayırma masasında altın mektup",
       "summary": "Altın mektup, yer aldığı grubun puanını ikiye katlar.",
       "paragraphs": [
-        "Altın mektup her damgaya uyar. Altın mektup geldiği yerde kalır; yalnızca baştan itibaren uzanan altın mektup ya da baştaki damga dizisinin içinde olduğunda o gruba katılır, ayrı düşen iki grubu birleştirir ve Kombo ile Ateş çarpanları uygulanmadan önce o grubun puanını ikiye katlar. Yalnızca altın mektup kaldıysa herhangi bir damga düğmesine dokunarak gönderebilirsin.",
+        "Altın mektup her damgaya uyar. Aynı damgalı mektupların arasına düşerse onları tek grupta birleştirir. İçinde altın mektup olan grup, kombo ve Ateş çarpanlarından önce iki kat puan alır. Yalnızca altın mektup kaldıysa herhangi bir damga düğmesine dokunarak gönderebilirsin.",
         "Altı saniyelik Ateş için 18 mektup gönder. Bu sırada gruplar iki kat puan getirir. Mektuplar daha hızlı gelirken sıranın başını takip et."
       ],
       "copy_review": "pending"
