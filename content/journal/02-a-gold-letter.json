@@ -8,7 +8,8 @@
         "A gold letter matches any stamp. When it sits between letters with the same stamp, it links them into one batch. Any batch with a gold letter scores double, before combo and Fever multipliers. If only gold letters are waiting, any stamp button sends them.",
         "Deliver 18 letters to start six seconds of Fever. Batches earn double points during that window. Watch the head of the queue as the deliveries speed up."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "ko": {
       "title": "분류대에 황금 편지가 도착했어요",
@@ -17,7 +18,8 @@
         "황금 편지는 어떤 도장에도 맞아요. 같은 도장 편지 사이에 끼면 두 묶음을 하나로 이어 줘요. 황금 편지가 든 묶음은 콤보와 피버 배수를 적용하기 전에 점수가 두 배가 돼요. 황금 편지만 남았다면 아무 도장 버튼이나 눌러 보내세요.",
         "편지 18장을 보내면 6초 동안 피버가 켜지고 묶음 점수가 두 배가 돼요. 편지가 더 빠르게 도착하니 줄 맨 앞을 살펴보세요."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "ja": {
       "title": "金の手紙が仕分け台に届きました",
@@ -26,7 +28,8 @@
         "金の手紙はどのスタンプにも合います。同じスタンプの手紙の間に入ると、二つの束を一つにつなぎます。金の手紙を含む束は、コンボとフィーバーの倍率をかける前の得点が2倍になります。金の手紙だけなら、どのスタンプボタンでも送れます。",
         "18通送るとフィーバーが6秒間続き、その間は束の得点が2倍になります。手紙が速く届くので、列の先頭に注目しましょう。"
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "zh-Hant": {
       "title": "分揀台上的金色信件",
@@ -35,7 +38,8 @@
         "金色信件可以搭配任何印章。夾在相同印章的信之間時，能把兩疊信連成一疊。含有金色信件的整疊信，在套用連擊和狂熱倍率前分數加倍。如果只剩金色信件，點任一印章按鈕就能寄出。",
         "寄出 18 封信後，狂熱會持續 6 秒，這段時間的整疊分數加倍。到件速度變快時，記得留意隊伍最前端。"
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "es": {
       "title": "Una carta dorada llega a la mesa",
@@ -44,7 +48,8 @@
         "La carta dorada combina con cualquier sello. Si queda entre cartas con el mismo sello, las une en un solo lote. Un lote con una carta dorada vale el doble antes de aplicar los multiplicadores de combo y fiebre. Si solo quedan cartas doradas, puedes enviarlas con cualquier botón de sello.",
         "Envía 18 cartas para activar seis segundos de fiebre. Durante ese tiempo, los lotes valen el doble. Vigila el principio de la fila cuando se aceleren las llegadas."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "pt-BR": {
       "title": "Uma carta dourada na mesa de triagem",
@@ -53,7 +58,8 @@
         "A carta dourada combina com qualquer carimbo. Se ficar entre cartas com o mesmo carimbo, ela as junta em um só lote. Um lote com carta dourada vale o dobro antes dos multiplicadores de combo e febre. Se só houver cartas douradas, qualquer botão de carimbo serve para enviá-las.",
         "Envie 18 cartas para ativar seis segundos de febre. Nesse período, os lotes valem o dobro. Observe a frente da fila enquanto as entregas ficam mais rápidas."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "fr": {
       "title": "Une lettre dorée sur le bureau de tri",
@@ -62,7 +68,8 @@
         "La lettre dorée s’associe à n’importe quel tampon. Placée entre des lettres portant le même tampon, elle les réunit en un seul lot. Un lot qui contient une lettre dorée vaut le double, avant l’application des multiplicateurs de combo et de fièvre. S’il ne reste que des lettres dorées, envoyez-les avec n’importe quel bouton de tampon.",
         "Expédiez 18 lettres pour déclencher six secondes de fièvre. Les lots valent le double pendant ce laps de temps. Gardez un œil sur la tête de file lorsque les lettres arrivent plus vite."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "de": {
       "title": "Ein goldener Brief auf dem Sortiertisch",
@@ -71,7 +78,8 @@
         "Ein goldener Brief passt zu jedem Stempel. Liegt er zwischen Briefen mit demselben Stempel, verbindet er sie zu einem Stapel. Ein Stapel mit einem goldenen Brief bringt doppelte Punkte, bevor die Kombo- und Fiebermultiplikatoren dazukommen. Warten nur goldene Briefe, kannst du sie mit jeder Stempeltaste abschicken.",
         "Schicke 18 Briefe ab, um sechs Sekunden Fieber zu starten. In dieser Zeit bringen Stapel doppelte Punkte. Achte auf den vordersten Brief, wenn die Zustellungen schneller werden."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "id": {
       "title": "Surat emas di meja sortir",
@@ -80,7 +88,8 @@
         "Surat emas cocok dengan stempel apa pun. Jika terselip di antara surat berstempel sama, surat emas menyatukannya menjadi satu kelompok. Kelompok yang memuat surat emas mendapat skor dua kali lipat sebelum pengali kombo dan Fever berlaku. Jika hanya ada surat emas, ketuk tombol stempel mana saja untuk mengirimnya.",
         "Kirim 18 surat untuk memulai enam detik Fever. Selama itu, skor kelompok menjadi dua kali lipat. Perhatikan bagian depan antrean ketika surat tiba lebih cepat."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "th": {
       "title": "จดหมายทองบนโต๊ะคัดแยก",
@@ -89,7 +98,8 @@
         "จดหมายทองเข้ากับตราประทับได้ทุกแบบ ถ้าอยู่ระหว่างจดหมายที่มีตราประทับเดียวกัน จะเชื่อมให้เป็นชุดเดียว ชุดที่มีจดหมายทองจะได้คะแนนสองเท่าก่อนใช้ตัวคูณคอมโบและฟีเวอร์ ถ้าเหลือแต่จดหมายทอง ให้แตะปุ่มตราประทับปุ่มไหนก็ได้เพื่อส่ง",
         "ส่งจดหมาย 18 ใบเพื่อเริ่มฟีเวอร์ 6 วินาที ในช่วงนี้คะแนนของชุดจะเพิ่มเป็นสองเท่า คอยดูหน้าแถวเมื่อจดหมายมาถึงเร็วขึ้น"
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "vi": {
       "title": "Thư vàng trên bàn phân loại",
@@ -98,7 +108,8 @@
         "Thư vàng hợp với mọi con dấu. Khi nằm giữa những lá thư cùng con dấu, thư vàng nối chúng thành một lô. Lô có thư vàng được nhân đôi điểm trước khi tính hệ số combo và Cao trào. Nếu chỉ còn thư vàng, chạm nút con dấu nào cũng gửi được.",
         "Gửi 18 lá thư để kích hoạt sáu giây Cao trào. Trong thời gian đó, điểm của mỗi lô được nhân đôi. Hãy để ý đầu hàng khi thư đến nhanh hơn."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     },
     "tr": {
       "title": "Ayırma masasında altın mektup",
@@ -107,7 +118,8 @@
         "Altın mektup her damgaya uyar. Aynı damgalı mektupların arasına düşerse onları tek grupta birleştirir. İçinde altın mektup olan grup, kombo ve Ateş çarpanlarından önce iki kat puan alır. Yalnızca altın mektup kaldıysa herhangi bir damga düğmesine dokunarak gönderebilirsin.",
         "Altı saniyelik Ateş için 18 mektup gönder. Bu sırada gruplar iki kat puan getirir. Mektuplar daha hızlı gelirken sıranın başını takip et."
       ],
-      "copy_review": "pending"
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-09"
     }
   }
 }
