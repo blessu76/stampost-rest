@@ -290,9 +290,12 @@ class SiteTests(unittest.TestCase):
         complete = {slug: posts[slug] for slug in posts}
         self.assertIsNone(choose(posts, {slug: "2026-11-26" for slug in complete}, "2026-12-31"))
         # 아직 안 나간 검수 완료 글이 있으면 그 다음 날짜에 그 중 하나를 돌려준다 (같은 날 재발행은 막는다)
-        pending = set(posts) - set(ledger)
+        day = "2099-01-01"
+        pending = {
+            slug for slug in set(posts) - set(ledger)
+            if not site.journal_content.review_problems(posts[slug], day)
+        }
         if pending:
-            day = "2099-01-01"
             slug = choose(posts, ledger, day)
             self.assertIn(slug, pending)
             self.assertEqual(choose(posts, {**ledger, slug: day}, day), None)

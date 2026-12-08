@@ -23,20 +23,20 @@
     },
     "ja": {
       "title": "先頭の封筒が作るリズム",
-      "summary": "45秒のラウンドでは、列の先頭の封筒に付いた切手から仕分けが始まります。",
+      "summary": "45秒のラウンドでは、列の先頭の封筒に付いたスタンプから仕分けが始まります。",
       "paragraphs": [
-        "先頭の封筒と同じ切手をタップします。先頭に同じ切手の封筒が続いていれば、一度にまとめて送れます。6通をまとめて送ると基本点は21点です。",
-        "仕分けながら到着レーンも見てみましょう。次が月の切手なら、少し待つと月の束を大きくできることがあります。列がいっぱいになりそうなら、今ある手紙を送って次の便の場所を空けましょう。"
+        "先頭の封筒と同じスタンプをタップします。先頭に同じスタンプの封筒が続いていれば、一度にまとめて送れます。6通をまとめて送ると基本点は21点です。",
+        "仕分けながら到着レーンも見てみましょう。次が月のスタンプなら、少し待つと月の束を大きくできることがあります。列がいっぱいになりそうなら、今ある手紙を送って次の便の場所を空けましょう。"
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
     },
     "zh-Hant": {
       "title": "第一封信決定分揀節奏",
-      "summary": "在 45 秒的回合裡，從隊伍最前方信封上的郵票開始分揀。",
+      "summary": "在 45 秒的回合裡，從隊伍最前方信封上的印章開始分揀。",
       "paragraphs": [
-        "輕觸與第一封信相同的郵票。如果隊伍前端連續幾封信的郵票相同，輕觸一次就能把整疊寄出去。一口氣寄出六封信的基本分數是 21 分。",
-        "分揀時也留意到件軌道。下一封是月亮郵票時，等一下可能會讓月亮信件多一封。隊伍快滿時，先寄出手上的信，替下一封騰出空位。"
+        "輕觸與第一封信相同的印章。如果隊伍前端連續幾封信的印章相同，輕觸一次就能把整疊寄出去。一口氣寄出六封信的基本分數是 21 分。",
+        "分揀時也留意到件軌道。下一封是月亮印章時，等一下可能會讓月亮信件多一封。隊伍快滿時，先寄出手上的信，替下一封騰出空位。"
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
@@ -53,70 +53,70 @@
     },
     "pt-BR": {
       "title": "O primeiro envelope dita o ritmo",
-      "summary": "Em uma rodada de 45 segundos, o selo do primeiro envelope da fila indica por onde começar.",
+      "summary": "Em uma rodada de 45 segundos, o carimbo do primeiro envelope da fila indica por onde começar.",
       "paragraphs": [
-        "Toque no selo que corresponde ao do primeiro envelope. Quando há vários envelopes seguidos com o mesmo selo na frente da fila, um toque envia todo o lote. Seis envelopes em sequência valem 21 pontos base.",
-        "Observe a esteira de chegada durante a triagem. Se o próximo selo for de lua, esperar um pouco pode aumentar o lote. Quando a fila estiver quase cheia, envie as cartas que já estão lá para abrir espaço para a próxima."
+        "Toque no carimbo que corresponde ao do primeiro envelope. Quando há vários envelopes seguidos com o mesmo carimbo na frente da fila, um toque envia todo o lote. Seis envelopes em sequência valem 21 pontos base.",
+        "Observe a esteira de chegada durante a triagem. Se o próximo carimbo for de lua, esperar um pouco pode aumentar o lote. Quando a fila estiver quase cheia, envie as cartas que já estão lá para abrir espaço para a próxima."
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
     },
     "fr": {
       "title": "La première enveloppe donne le rythme",
-      "summary": "Lors d’une manche de 45 secondes, le timbre sur la première enveloppe indique par où commencer.",
+      "summary": "Lors d’une manche de 45 secondes, le tampon sur la première enveloppe indique par où commencer.",
       "paragraphs": [
-        "Touchez le timbre correspondant à la première enveloppe. Si plusieurs enveloppes au début de la file portent le même timbre, un seul geste envoie le lot entier. Six enveloppes d’affilée rapportent 21 points de base.",
-        "Surveillez le tapis d’arrivée pendant le tri. Si le prochain timbre est une lune, patienter un instant peut agrandir le lot. Si la file est presque pleine, expédiez les lettres déjà présentes pour laisser de la place à la suivante."
+        "Touchez le tampon correspondant à la première enveloppe. Si plusieurs enveloppes au début de la file portent le même tampon, un seul geste envoie le lot entier. Six enveloppes d’affilée rapportent 21 points de base.",
+        "Surveillez le tapis d’arrivée pendant le tri. Si le prochain tampon est une lune, patienter un instant peut agrandir le lot. Si la file est presque pleine, expédiez les lettres déjà présentes pour laisser de la place à la suivante."
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
     },
     "de": {
       "title": "Der erste Umschlag gibt den Takt vor",
-      "summary": "In einer 45-Sekunden-Runde zeigt die Briefmarke auf dem vordersten Umschlag, womit du anfängst.",
+      "summary": "In einer 45-Sekunden-Runde zeigt der Stempel auf dem vordersten Umschlag, womit du anfängst.",
       "paragraphs": [
-        "Tippe auf die Marke, die zum ersten Umschlag passt. Liegen mehrere Umschläge mit derselben Marke direkt hintereinander vorn, schickst du sie mit einem Tippen alle ab. Sechs Umschläge in einem Stapel bringen 21 Basispunkte.",
-        "Schau beim Sortieren auch auf die Ankunftsleiste. Ist als Nächstes eine Mondmarke dran, kannst du durch kurzes Warten den Stapel vergrößern. Ist die Reihe fast voll, schick die vorhandenen Briefe ab, um Platz für den nächsten zu schaffen."
+        "Tippe auf den Stempel, der zum ersten Umschlag passt. Liegen mehrere Umschläge mit demselben Stempel direkt hintereinander vorn, schickst du sie mit einem Tippen alle ab. Sechs Umschläge in einem Stapel bringen 21 Basispunkte.",
+        "Schau beim Sortieren auch auf die Ankunftsleiste. Ist als Nächstes ein Mondstempel dran, kannst du durch kurzes Warten den Stapel vergrößern. Ist die Reihe fast voll, schick die vorhandenen Briefe ab, um Platz für den nächsten zu schaffen."
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
     },
     "id": {
       "title": "Amplop pertama menentukan ritme",
-      "summary": "Dalam ronde 45 detik, prangko pada amplop terdepan menunjukkan dari mana Anda mulai.",
+      "summary": "Dalam ronde 45 detik, stempel pada amplop terdepan menunjukkan dari mana Anda mulai.",
       "paragraphs": [
-        "Ketuk prangko yang cocok dengan amplop terdepan. Jika beberapa amplop berprangko sama berurutan di bagian depan, satu ketukan mengirim semuanya. Enam amplop berurutan bernilai 21 poin dasar.",
-        "Perhatikan jalur kedatangan saat menyortir. Jika berikutnya prangko bulan, menunggu sebentar dapat menambah isi kelompok itu. Saat antrean hampir penuh, kirim surat yang sudah ada agar ada tempat untuk surat berikutnya."
+        "Ketuk stempel yang cocok dengan amplop terdepan. Jika beberapa amplop berstempel sama berurutan di bagian depan, satu ketukan mengirim semuanya. Enam amplop berurutan bernilai 21 poin dasar.",
+        "Perhatikan jalur kedatangan saat menyortir. Jika berikutnya stempel bulan, menunggu sebentar dapat menambah isi kelompok itu. Saat antrean hampir penuh, kirim surat yang sudah ada agar ada tempat untuk surat berikutnya."
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
     },
     "th": {
       "title": "ซองจดหมายใบแรกกำหนดจังหวะ",
-      "summary": "ในรอบที่ยาว 45 วินาที แสตมป์บนซองแรกของแถวจะบอกว่าควรเริ่มจากตรงไหน",
+      "summary": "ในรอบที่ยาว 45 วินาที ตราประทับบนซองแรกของแถวจะบอกว่าควรเริ่มจากตรงไหน",
       "paragraphs": [
-        "แตะแสตมป์ที่ตรงกับซองใบแรก หากซองที่มีแสตมป์เหมือนกันเรียงติดกันอยู่หน้าแถว แตะครั้งเดียวก็ส่งได้ทั้งชุด ซองหกใบที่เรียงติดกันมีคะแนนพื้นฐาน 21 คะแนน",
-        "ดูรางรับจดหมายไปด้วยขณะคัดแยก ถ้าดวงถัดไปเป็นแสตมป์พระจันทร์ การรอสักครู่อาจทำให้ชุดพระจันทร์ใหญ่ขึ้น หากแถวใกล้เต็ม ให้ส่งจดหมายที่มีอยู่เพื่อเว้นที่ไว้สำหรับจดหมายถัดไป"
+        "แตะตราประทับที่ตรงกับซองใบแรก หากซองที่มีตราประทับเหมือนกันเรียงติดกันอยู่หน้าแถว แตะครั้งเดียวก็ส่งได้ทั้งชุด ซองหกใบที่เรียงติดกันมีคะแนนพื้นฐาน 21 คะแนน",
+        "ดูรางรับจดหมายไปด้วยขณะคัดแยก ถ้าดวงถัดไปเป็นตราประทับพระจันทร์ การรอสักครู่อาจทำให้ชุดพระจันทร์ใหญ่ขึ้น หากแถวใกล้เต็ม ให้ส่งจดหมายที่มีอยู่เพื่อเว้นที่ไว้สำหรับจดหมายถัดไป"
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
     },
     "vi": {
       "title": "Phong bì đầu hàng tạo nhịp cho cả lượt",
-      "summary": "Trong lượt chơi 45 giây, con tem trên phong bì đầu hàng cho bạn biết nên bắt đầu từ đâu.",
+      "summary": "Trong lượt chơi 45 giây, con dấu trên phong bì đầu hàng cho bạn biết nên bắt đầu từ đâu.",
       "paragraphs": [
-        "Chạm vào tem khớp với phong bì đầu hàng. Khi nhiều phong bì liên tiếp ở đầu hàng mang cùng một tem, một lần chạm sẽ gửi cả lô. Sáu phong bì liền nhau cho 21 điểm cơ bản.",
-        "Để ý đường thư đến trong lúc phân loại. Nếu lá thư tiếp theo mang tem mặt trăng, đợi một chút có thể giúp lô thư mặt trăng lớn hơn. Nếu hàng gần đầy, hãy gửi số thư đang có để dành chỗ cho lá tiếp theo."
+        "Chạm vào con dấu khớp với phong bì đầu hàng. Khi nhiều phong bì liên tiếp ở đầu hàng mang cùng một con dấu, một lần chạm sẽ gửi cả lô. Sáu phong bì liền nhau cho 21 điểm cơ bản.",
+        "Để ý đường thư đến trong lúc phân loại. Nếu lá thư tiếp theo mang con dấu mặt trăng, đợi một chút có thể giúp lô thư mặt trăng lớn hơn. Nếu hàng gần đầy, hãy gửi số thư đang có để dành chỗ cho lá tiếp theo."
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
     },
     "tr": {
       "title": "İlk zarf tempoyu belirler",
-      "summary": "45 saniyelik turda nereden başlayacağını sıranın başındaki zarfın pulu gösterir.",
+      "summary": "45 saniyelik turda nereden başlayacağını sıranın başındaki zarfın damgası gösterir.",
       "paragraphs": [
-        "İlk zarfın puluna uyan düğmeye dokun. Aynı pulu taşıyan zarflar sıranın başında peş peşeyse tek dokunuşla tüm grubu gönderirsin. Art arda gelen altı zarfın taban puanı 21’dir.",
-        "Mektupları ayırırken geliş şeridine de bak. Sıradaki pul aysa biraz beklemek ay pullu grubu büyütebilir. Sıra dolmak üzereyse elindeki mektupları gönderip bir sonraki için yer aç."
+        "İlk zarfın damgasına uyan düğmeye dokun. Aynı damgayı taşıyan zarflar sıranın başında peş peşeyse tek dokunuşla tüm grubu gönderirsin. Art arda gelen altı zarfın taban puanı 21’dir.",
+        "Mektupları ayırırken geliş şeridine de bak. Sıradaki damga aysa biraz beklemek ay damgalı grubu büyütebilir. Sıra dolmak üzereyse elindeki mektupları gönderip bir sonraki için yer aç."
       ],
       "copy_review": "iris",
       "copy_review_date": "2026-12-06"
