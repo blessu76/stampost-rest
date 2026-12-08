@@ -250,13 +250,49 @@ class SiteTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "one entry per calendar day"):
                     site.expected_files()
 
-    def test_shipped_journal_publishes_only_the_first_entry(self):
+    def test_journal_output_matches_the_publication_ledger(self):
         posts, ledger = site.journal_data()
-        self.assertEqual(list(ledger), ["the-first-envelope"])
-        self.assertEqual(site.journal_content.next_post(posts, ledger, ledger["the-first-envelope"]), None)
         sections = site.journal_content.sections(ledger)
-        self.assertEqual(list(sections), ["journal/the-first-envelope/"])
-        listing = (site.PUBLIC / "journal/index.html").read_text(encoding="utf-8")
-        self.assertIn('href="/journal/the-first-envelope/"', listing)
-        self.assertNotIn("a-gold-letter", listing)
-        self.assertTrue((site.PUBLIC / "journal/the-first-envelope/index.html").is_file())
+        self.assertEqual(set(sections), {f"journal/{slug}/" for slug in ledger})
+        published = set(ledger)  # journal_data() 는 발행 기록의 모든 글이 소스에 있음을 이미 확인한다
+
+        # ① 발행 기록에 없는 글의 slug·제목은 public/ 어디에도 없다
+        withheld = {slug: editions for slug, editions in posts.items() if slug not in ledger}
+        for slug, editions in withheld.items():
+            needles = {slug, *(edition["title"] for edition in editions.values())}
+            for path in sorted(path for path in site.PUBLIC.rglob("*") if path.is_file()):
+                text = path.read_text(encoding="utf-8", errors="ignore")
+                with self.subTest(slug=slug, file=path.relative_to(site.PUBLIC).as_posix()):
+                    for needle in needles:
+                        self.assertNotIn(needle, text)
+                    self.assertNotIn(site.route("en", f"journal/{slug}/"), text)
+
+        # ② 발행 기록에 있는 글은 지원 언어마다 글 페이지와 저널 목록 항목이 있다
+        sitemap = (site.PUBLIC / "sitemap.xml").read_text(encoding="utf-8")
+        for slug in published:
+            post = sections[f"journal/{slug}/"][1]
+            for lang in site.languages.SUPPORTED:
+                with self.subTest(slug=slug, lang=lang):
+                    page = site.PUBLIC / site.route(lang, f"journal/{slug}/").lstrip("/") / "index.html"
+                    self.assertTrue(page.is_file(), page)
+                    post_html = page.read_text(encoding="utf-8")
+                    self.assertIn(f"<h1>{site.esc(posts[slug][lang]['title'])}</h1>", post_html)
+                    self.assertIn(f'<time datetime="{post}">{post}</time>', post_html)
+                    listing = (site.PUBLIC / site.route(lang, "journal/").lstrip("/") / "index.html").read_text(encoding="utf-8")
+                    self.assertIn(f'href="{site.route(lang, f"journal/{slug}/")}"', listing)
+                    self.assertIn(site.esc(posts[slug][lang]["title"]), listing)
+                    self.assertIn(site.route(lang, f"journal/{slug}/"), sitemap)
+
+    def test_next_post_returns_the_next_reviewed_post_not_yet_published(self):
+        posts, ledger = site.journal_data()
+        choose = site.journal_content.next_post
+        # 발행 기록이 모든 글을 덮으면 다음 날에도 내보낼 글이 없다
+        complete = {slug: posts[slug] for slug in posts}
+        self.assertIsNone(choose(posts, {slug: "2026-11-26" for slug in complete}, "2026-12-31"))
+        # 아직 안 나간 검수 완료 글이 있으면 그 다음 날짜에 그 중 하나를 돌려준다 (같은 날 재발행은 막는다)
+        pending = set(posts) - set(ledger)
+        if pending:
+            day = "2099-01-01"
+            slug = choose(posts, ledger, day)
+            self.assertIn(slug, pending)
+            self.assertEqual(choose(posts, {**ledger, slug: day}, day), None)
