@@ -18,7 +18,9 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'journal: publish ')
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      startsWith(github.event.head_commit.message, 'journal: publish ')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
