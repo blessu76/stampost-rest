@@ -147,6 +147,22 @@ class SiteTests(unittest.TestCase):
                             if target.path.startswith("/assets/"):
                                 self.assertTrue(target.query.startswith("v="), target.path)
 
+    def test_every_language_page_has_a_favicon(self):
+        icon_href = site.asset_url("design/mailbox.svg", (site.ROOT / "assets/design/mailbox.svg").read_bytes())
+        icon_line = f'<link rel="icon" type="image/svg+xml" href="{icon_href}">'
+        viewport = '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        for lang in site.languages.SUPPORTED:
+            page_path = site.PUBLIC / site.route(lang).lstrip("/") / "index.html"
+            with self.subTest(lang=lang):
+                head = page_path.read_text(encoding="utf-8").split("</head>", 1)[0]
+                self.assertIn(icon_line, head)
+                self.assertEqual(head.index(icon_line), head.index(viewport) + len(viewport) + 1)
+                self.assertLess(head.index(icon_line), head.index("<title>"))
+                page = Page(page_path)
+                icons = page.find("link", rel="icon", type="image/svg+xml")
+                self.assertEqual(len(icons), 1)
+                self.assertEqual(icons[0]["href"], icon_href)
+
     def test_layout_css(self):
         css = (site.ROOT / "assets/stampost.css").read_text(encoding="utf-8")
         rules = {

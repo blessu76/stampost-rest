@@ -267,6 +267,7 @@ def render_page(lang, section, stylesheets, scripts, artwork, posts, journal_sec
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="{esc(artwork['mailbox'])}">
 <title>{esc(title)}</title>
 <meta name="description" content="{description}">
 <meta property="og:type" content="{og_type}">
