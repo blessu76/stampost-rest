@@ -27,6 +27,22 @@ body {
 :lang(ko) body { word-break: keep-all; overflow-wrap: break-word; }
 a { color: var(--red); text-underline-offset: .2em; }
 a:focus-visible, select:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.skip {
+  position: absolute;
+  top: 8px;
+  left: -999px;
+  z-index: 10;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: .5rem .9rem;
+  border-radius: var(--ipe-radius);
+  background: var(--ipe-color-mast);
+  color: var(--ipe-color-mast-ink);
+  font-weight: 750;
+  text-decoration: none;
+}
+.skip:focus { left: 8px; }
 button { font: inherit; }
 main { flex: 1 0 auto; }
 h1, h2, p { margin: 0; }

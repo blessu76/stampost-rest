@@ -284,13 +284,14 @@ def render_page(lang, section, stylesheets, scripts, artwork, posts, journal_sec
 {game_script}
 </head>
 <body{body_class}>
+<a class="skip" href="#main">{esc(copy["skip"])}</a>
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="{route(lang)}"><span class="brand-mark" aria-hidden="true">✉</span>{esc(brand)}</a>
     <div class="header-links"><a href="{route(lang, 'support/')}">{esc(copy["support"])}</a>{select}</div>
   </div>
 </header>
-<main>
+<main id="main">
 {content}
 </main>
 <footer class="footer">

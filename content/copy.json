@@ -43,6 +43,7 @@
     "appText": "The iOS and Android app is in testing. Store links will be available at launch.",
     "home": "Game overview",
     "missing": "This page couldn’t be found.",
+    "skip": "Skip to content",
     "rushRules": [
       "Gold letters match any stamp and double the batch score. The 4th consecutive correct stamp scores ×2 and the 8th scores ×3. A wrong stamp or 3.5 seconds with mail waiting breaks the combo.",
       "Send 18 letters to start 6 seconds of Fever. Points double and extra arrivals are skipped when the queue is full.",
@@ -93,6 +94,7 @@
     "appText": "iOS·Android 앱은 테스트 중이에요. 스토어 링크는 앱 출시 후에 열립니다.",
     "home": "게임 소개",
     "missing": "페이지를 찾을 수 없어요.",
+    "skip": "본문으로 건너뛰기",
     "rushRules": [
       "황금 편지는 어떤 도장에도 맞고 묶음 점수를 두 배로 올려요. 4콤보부터 ×2, 8콤보부터 ×3입니다. 틀리거나 편지가 대기 중인 채 3.5초가 지나면 콤보가 끊겨요.",
       "18장을 보내면 6초 동안 피버가 열려요. 점수가 두 배가 되고 대기줄이 가득 차도 넘치는 편지만 건너뛰어요.",
@@ -143,6 +145,7 @@
     "appText": "iOS・Androidアプリはテスト中です。公開後にストアへのリンクをご案内します。",
     "home": "ゲーム紹介",
     "missing": "ページが見つかりません。",
+    "skip": "本文へスキップ",
     "rushRules": [
       "金の手紙はどのスタンプにも合い、その束の得点を2倍にします。4コンボから×2、8コンボから×3です。間違えるか、手紙が並んだまま3.5秒経つとコンボが途切れます。",
       "18通を送ると6秒間のフィーバーが始まります。得点は2倍になり、列が満杯なら新しい手紙だけをスキップします。",
@@ -193,6 +196,7 @@
     "appText": "iOS 和 Android 版正在測試中，正式推出後將提供商店連結。",
     "home": "遊戲介紹",
     "missing": "找不到這個頁面。",
+    "skip": "跳到主要內容",
     "rushRules": [
       "金色信件可配合任一印章，讓整批得分加倍。從第 4 次連擊起為 ×2，第 8 次起為 ×3。蓋錯印章，或有信件等候達 3.5 秒，連擊就會中斷。",
       "寄出 18 封即可進入狂熱狀態 6 秒，得分加倍。佇列滿時只會略過新信件。",
@@ -243,6 +247,7 @@
     "appText": "La aplicación para iOS y Android está en pruebas. Los enlaces a las tiendas estarán disponibles en el lanzamiento.",
     "home": "Sobre el juego",
     "missing": "No encontramos esta página.",
+    "skip": "Saltar al contenido",
     "rushRules": [
       "La carta dorada combina con cualquier sello y duplica los puntos del lote. A partir del 4.º acierto seguido, ×2, y del 8.º, ×3. Un error o 3,5 segundos con cartas en espera cortan el combo.",
       "Envía 18 cartas para activar 6 segundos de fiebre. Los puntos se duplican y, si la fila está llena, se omiten las nuevas cartas.",
@@ -293,6 +298,7 @@
     "appText": "O aplicativo para iOS e Android está em testes. Os links das lojas estarão disponíveis no lançamento.",
     "home": "Sobre o jogo",
     "missing": "Não encontramos esta página.",
+    "skip": "Ir para o conteúdo",
     "rushRules": [
       "A carta dourada combina com qualquer selo e dobra os pontos do lote. A partir do 4º acerto seguido, ×2, e do 8º, ×3. Um erro ou 3,5 segundos com cartas na fila interrompem o combo.",
       "Envie 18 cartas para ativar 6 segundos de febre. Os pontos dobram e, se a fila estiver cheia, as novas cartas são ignoradas.",
@@ -343,6 +349,7 @@
     "appText": "L’application iOS et Android est en cours de test. Les liens des boutiques seront disponibles à sa sortie.",
     "home": "Présentation du jeu",
     "missing": "Cette page est introuvable.",
+    "skip": "Aller au contenu",
     "rushRules": [
       "La lettre dorée va avec tous les tampons et double les points du lot. Dès la 4e réussite de suite, ×2, puis ×3 dès la 8e. Une erreur ou 3,5 secondes avec du courrier en attente brisent le combo.",
       "Envoyez 18 lettres pour déclencher 6 secondes de fièvre. Les points doublent et, si la file est pleine, les nouvelles lettres sont ignorées.",
@@ -393,6 +400,7 @@
     "appText": "Die App für iOS und Android wird getestet. Die Store-Links folgen zur Veröffentlichung.",
     "home": "Spielübersicht",
     "missing": "Diese Seite wurde nicht gefunden.",
+    "skip": "Zum Inhalt springen",
     "rushRules": [
       "Goldene Briefe passen zu jedem Stempel und verdoppeln die Punkte des Stapels. Ab dem 4. richtigen Stempel in Folge gilt ×2, ab dem 8. ×3. Ein Fehler oder 3,5 Sekunden mit wartenden Briefen beenden die Kombo.",
       "Verschicke 18 Briefe für 6 Sekunden Fieber. Die Punkte zählen doppelt und bei voller Schlange werden neue Briefe übersprungen.",
@@ -443,6 +451,7 @@
     "appText": "Aplikasi iOS dan Android sedang diuji. Tautan toko tersedia saat aplikasi dirilis.",
     "home": "Tentang game",
     "missing": "Halaman ini tidak ditemukan.",
+    "skip": "Langsung ke konten",
     "rushRules": [
       "Surat emas cocok dengan semua cap dan menggandakan poin kiriman. Mulai cap benar ke-4 berturut-turut, poin ×2, lalu ×3 mulai cap ke-8. Salah cap atau membiarkan surat menunggu 3,5 detik memutus kombo.",
       "Kirim 18 surat untuk memulai Fever selama 6 detik. Poin digandakan, dan surat baru dilewati jika antrean penuh.",
@@ -493,6 +502,7 @@
     "appText": "แอป iOS และ Android อยู่ระหว่างทดสอบ ลิงก์สโตร์จะพร้อมเมื่อเปิดตัวแอป",
     "home": "แนะนำเกม",
     "missing": "ไม่พบหน้านี้",
+    "skip": "ข้ามไปยังเนื้อหา",
     "rushRules": [
       "จดหมายทองเข้ากับทุกตราและเพิ่มคะแนนทั้งชุดเป็นสองเท่า กดถูกติดกันตั้งแต่ครั้งที่ 4 ได้ ×2 ตั้งแต่ครั้งที่ 8 ได้ ×3 คอมโบจะขาดเมื่อกดผิดหรือมีจดหมายรอนาน 3.5 วินาที",
       "ส่ง 18 ซองเพื่อเปิดฟีเวอร์ 6 วินาที คะแนนจะเพิ่มเป็นสองเท่า และจะข้ามจดหมายใหม่เมื่อคิวเต็ม",
@@ -543,6 +553,7 @@
     "appText": "Ứng dụng iOS và Android đang được thử nghiệm. Liên kết cửa hàng sẽ có khi ứng dụng ra mắt.",
     "home": "Giới thiệu trò chơi",
     "missing": "Không tìm thấy trang này.",
+    "skip": "Chuyển đến nội dung",
     "rushRules": [
       "Thư vàng hợp với mọi dấu và nhân đôi điểm cả lô. Từ lần đóng đúng liên tiếp thứ 4 được ×2, từ lần thứ 8 được ×3. Đóng sai hoặc để thư chờ 3,5 giây sẽ ngắt combo.",
       "Gửi 18 thư để kích hoạt Cao trào trong 6 giây. Điểm tăng gấp đôi và thư mới được bỏ qua nếu hàng chờ đã đầy.",
@@ -593,6 +604,7 @@
     "appText": "iOS ve Android uygulaması test ediliyor. Mağaza bağlantıları uygulama çıktığında açılacak.",
     "home": "Oyun hakkında",
     "missing": "Sayfa bulunamadı.",
+    "skip": "İçeriğe geç",
     "rushRules": [
       "Altın mektup her damgaya uyar ve destenin puanını ikiye katlar. Art arda 4. doğru damgadan itibaren ×2, 8. damgadan itibaren ×3 puan kazanırsın. Yanlış damga veya mektupların 3,5 saniye beklemesi komboyu bozar.",
       "18 mektup gönderince 6 saniyelik Ateş modu başlar. Puanlar ikiye katlanır ve sıra doluysa yeni mektuplar atlanır.",

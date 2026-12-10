@@ -163,6 +163,24 @@ class SiteTests(unittest.TestCase):
                 self.assertEqual(len(icons), 1)
                 self.assertEqual(icons[0]["href"], icon_href)
 
+    def test_every_language_page_has_a_skip_link_to_main(self):
+        _, ledger = site.journal_data()
+        sections = (*site.SECTIONS, *site.journal_content.sections(ledger))
+        for lang in site.languages.SUPPORTED:
+            for section in sections:
+                route = site.route(lang, section)
+                with self.subTest(route=route):
+                    page_path = site.PUBLIC / route.lstrip("/") / "index.html"
+                    page = Page(page_path)
+                    skip_link = page.find("a", href="#main", **{"class": "skip"})
+                    self.assertEqual(len(skip_link), 1)
+                    self.assertEqual(len(page.find("main", id="main")), 1)
+                    html = page_path.read_text(encoding="utf-8")
+                    self.assertIn(
+                        f'<a class="skip" href="#main">{site.esc(site.COPY[lang]["skip"])}</a>',
+                        html,
+                    )
+
     def test_layout_css(self):
         css = (site.ROOT / "assets/stampost.css").read_text(encoding="utf-8")
         rules = {
