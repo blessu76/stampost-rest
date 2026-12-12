@@ -8,8 +8,11 @@
         "There are only three stamps in Stampost: a flower, a moon, and a star. Every letter wears one of them, so your eye only ever has to tell three shapes apart. The front letter decides which button to tap, and the letters behind it decide how big the batch can grow.",
         "Learn each shape by its outline first. A flower spreads into petals, a moon curves into a hooked sliver, and a star shows sharp points. When letters arrive quickly, the outline is easier to catch than the finer detail, so glance at the shape rather than the colour.",
         "Then read the run, not just the front. If three flower letters sit together, one tap sends all three and the score climbs fast. If the front and the next letter differ, send the front alone and wait for a longer run to build.",
-        "As your eye gets used to the three shapes, the desk feels calmer. The round stays 45 seconds either way; reading the stamps well just gives you more of that time to play with."
-      ]
+        "A gold letter is the one exception: it wears no stamp of its own and matches any of the three, so a run rarely breaks on a gold. Every other letter carries exactly one of the three shapes.",
+        "As your eye gets used to the three shapes, the desk feels calmer. The round lasts at most 45 seconds; reading the stamps well just lets you put more of that time to work."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "ko": {
       "title": "분류대 위의 세 도장",
@@ -18,8 +21,11 @@
         "도장 우체국에는 도장이 세 개뿐이에요. 꽃, 달, 별이에요. 봉투마다 이 중 하나가 찍혀 있으니, 눈으로 구별할 모양은 셋뿐이에요. 맨 앞 봉투가 어느 버튼을 누를지 정하고, 뒤에 놓인 봉투들이 묶음을 얼마나 키울지 정해요.",
         "먼저 각 모양을 윤곽으로 익히세요. 꽃은 꽃잎으로 퍼지고, 달은 갈고리처럼 휘어지고, 별은 뾰족한 끝이 보여요. 봉투가 빠르게 들어올 때는 잔무늬보다 윤곽이 먼저 눈에 들어오니, 색보다 모양을 보세요.",
         "그다음엔 맨 앞만 아니라 이어진 줄을 보세요. 꽃 봉투 세 장이 나란히 있으면 한 번 눌러 셋을 함께 보내고 점수가 빠르게 올라요. 맨 앞과 다음 봉투가 다르면 앞장만 보내고 더 긴 묶음이 만들어지길 기다려요.",
-        "세 모양에 눈이 익으면 분류대가 한결 차분해져요. 한 판은 어느 쪽이든 45초지만, 도장을 잘 읽으면 그 시간을 더 넉넉하게 쓸 수 있어요."
-      ]
+        "황금 편지는 예외예요. 황금 편지에는 자기 도장이 없고 세 도장 어디에도 맞아서, 황금 편지가 낀 묶음은 좀처럼 끊기지 않아요. 나머지 봉투는 모두 세 모양 가운데 하나를 찍고 있어요.",
+        "세 모양에 눈이 익으면 분류대가 한결 차분해져요. 한 판은 길어야 45초지만, 도장을 잘 읽으면 그 시간을 더 넉넉하게 쓸 수 있어요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "ja": {
       "title": "仕分け台の三つのスタンプ",
@@ -28,8 +34,11 @@
         "Stampost のスタンプは三つだけ。花、月、星です。どの封筒にもこのうち一つが押されているので、見分ける形は三つだけです。先頭の封筒が押すボタンを決め、後ろの封筒がまとまりをどこまで大きくできるかを決めます。",
         "まずはそれぞれの形を輪郭で覚えましょう。花は花びらに広がり、月はかぎ状に曲がり、星はとがった先が出ます。封筒が速く届くときは細かい模様より輪郭のほうが先に目に入るので、色より形を見てください。",
         "次に、先頭だけでなく続きの列を見ましょう。花の封筒が三つ並んでいれば、一度押して三つまとめて送れ、点数が速く伸びます。先頭と次の封筒が違うときは先頭だけを送り、より長いまとまりが育つのを待ちます。",
-        "三つの形に目が慣れると、仕分け台がぐっと落ち着きます。一ラウンドはどちらでも45秒ですが、スタンプをよく読めばその時間をよりゆったり使えます。"
-      ]
+        "金の手紙だけは例外です。金の手紙には自分のスタンプがなく、三つのどれにも合うので、金の手紙が入ったまとまりはめったに途切れません。それ以外の封筒はどれも三つの形のうち一つを押されています。",
+        "三つの形に目が慣れると、仕分け台がぐっと落ち着きます。一ラウンドは長くても45秒ですが、スタンプをよく読めばその時間をよりゆったり使えます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "zh-Hant": {
       "title": "分揀台上的三種印章",
@@ -38,8 +47,11 @@
         "Stampost 只有三種印章：花、月亮和星星。每封信都蓋上其中一種，所以你只需要分辨三個形狀。隊首的信決定按哪個按鈕，後面的信則決定這一批能長到多大。",
         "先從輪廓記住每個形狀。花向外散成花瓣，月亮彎成一鈎細弧，星星則露出尖角。信件來得很快時，輪廓比細節更容易捕捉，所以看形狀，不要只看顏色。",
         "接著不只讀隊首，也讀整段連續的信。如果三封花的信連在一起，按一次就一起寄出，分數很快往上爬。如果隊首和下一封不同，就先單獨送出隊首，等更長的一批慢慢成形。",
-        "等眼睛熟悉了這三個形狀，分揀台會平靜許多。一局不論怎樣都是 45 秒，把印章讀好，只是讓你有更多時間從容發揮。"
-      ]
+        "金色信件是唯一的例外：它本身不蓋任何印章，卻能搭配三種印章中的任一種，所以含金色信件的批次很少中斷。其餘每封信都只蓋著三種形狀中的一種。",
+        "等眼睛熟悉了這三個形狀，分揀台會平靜許多。一局最多 45 秒，把印章讀好，只是讓你有更多時間從容發揮。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "es": {
       "title": "Los tres sellos del escritorio",
@@ -48,8 +60,11 @@
         "En Stampost solo hay tres sellos: una flor, una luna y una estrella. Cada carta lleva uno, así que tu vista solo tiene que distinguir tres formas. La carta de delante decide qué botón pulsar, y las de detrás deciden cuánto puede crecer el lote.",
         "Aprende cada forma por su contorno. La flor se abre en pétalos, la luna se curva en una media luna fina y la estrella muestra puntas afiladas. Cuando las cartas llegan rápido, el contorno se capta antes que el detalle, así que mira la forma y no el color.",
         "Después lee el tramo, no solo el frente. Si tres cartas de flor están juntas, un toque las envía todas y la puntuación sube deprisa. Si la primera y la siguiente difieren, envía solo la primera y espera a que crezca un tramo más largo.",
-        "Cuando tu vista se acostumbra a las tres formas, el escritorio se vuelve más tranquilo. La ronda dura 45 segundos de todos modos; leer bien los sellos solo te da más tiempo para jugar."
-      ]
+        "La carta dorada es la única excepción: no lleva sello propio y encaja con cualquiera de los tres, así que un tramo casi nunca se rompe en una dorada. Todas las demás cartas llevan exactamente una de las tres formas.",
+        "Cuando tu vista se acostumbra a las tres formas, el escritorio se vuelve más tranquilo. La ronda dura como mucho 45 segundos; leer bien los sellos solo te deja aprovechar mejor ese tiempo."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "pt-BR": {
       "title": "Os três carimbos da mesa",
@@ -58,8 +73,11 @@
         "No Stampost há só três carimbos: uma flor, uma lua e uma estrela. Cada carta traz um deles, então seus olhos só precisam distinguir três formas. A carta da frente decide qual botão tocar, e as de trás decidem quanto o lote pode crescer.",
         "Aprenda cada forma pelo contorno. A flor se abre em pétalas, a lua se curva num fio fino e a estrela mostra pontas afiadas. Quando as cartas chegam rápido, o contorno se percebe antes do detalhe, então olhe a forma, não a cor.",
         "Depois leia a sequência, não só a frente. Se três cartas de flor estão juntas, um toque envia todas e a pontuação sobe rápido. Se a primeira e a seguinte forem diferentes, envie só a primeira e espere formar uma sequência maior.",
-        "Quando seus olhos se acostumam às três formas, a mesa fica mais tranquila. A rodada dura 45 segundos de qualquer jeito; ler bem os carimbos só te dá mais tempo para jogar."
-      ]
+        "A carta dourada é a única exceção: não tem carimbo próprio e combina com qualquer um dos três, então uma sequência quase nunca se rompe numa dourada. Todas as outras cartas trazem exatamente uma das três formas.",
+        "Quando seus olhos se acostumam às três formas, a mesa fica mais tranquila. A rodada dura no máximo 45 segundos; ler bem os carimbos só te deixa aproveitar melhor esse tempo."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "fr": {
       "title": "Les trois tampons du bureau",
@@ -68,8 +86,11 @@
         "À Stampost, il n’y a que trois tampons : une fleur, une lune et une étoile. Chaque lettre en porte un, donc votre œil n’a que trois formes à distinguer. La lettre de tête décide du bouton à toucher, et celles qui suivent décident jusqu’où le lot peut grandir.",
         "Apprenez chaque forme par son contour. La fleur s’ouvre en pétales, la lune se courbe en un fin croissant et l’étoile montre des pointes nettes. Quand les lettres arrivent vite, le contour se saisit avant le détail : regardez la forme, pas la couleur.",
         "Ensuite, lisez la suite, pas seulement la tête. Si trois lettres à fleur se suivent, un seul geste les envoie toutes et le score grimpe vite. Si la première et la suivante diffèrent, envoyez la première seule et laissez une suite plus longue se former.",
-        "Quand votre œil s’habitue aux trois formes, le bureau paraît plus calme. La manche dure 45 secondes dans tous les cas ; bien lire les tampons vous donne simplement plus de temps pour jouer."
-      ]
+        "La lettre dorée est la seule exception : elle ne porte aucun tampon et s’associe aux trois, si bien qu’une suite se brise rarement sur une dorée. Toutes les autres lettres portent exactement l’une des trois formes.",
+        "Quand votre œil s’habitue aux trois formes, le bureau paraît plus calme. La manche dure 45 secondes au plus ; bien lire les tampons vous permet simplement d’en tirer davantage."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "de": {
       "title": "Die drei Stempel auf dem Tisch",
@@ -78,8 +99,11 @@
         "In Stampost gibt es nur drei Stempel: eine Blume, einen Mond und einen Stern. Jeder Brief trägt einen davon, also muss dein Auge nur drei Formen unterscheiden. Der vorderste Brief bestimmt, welche Taste du tippst, und die Briefe dahinter bestimmen, wie groß der Stapel werden kann.",
         "Lerne jede Form zuerst an ihrer Umrisslinie. Die Blume breitet sich in Blütenblättern aus, der Mond krümmt sich zu einer schmalen Sichel, der Stern zeigt spitze Zacken. Wenn die Briefe schnell kommen, ist der Umriss leichter zu erfassen als das Detail – schau auf die Form, nicht auf die Farbe.",
         "Lies dann die Folge, nicht nur den vordersten Brief. Liegen drei Blumenbriefe beieinander, schickt ein Tippen alle drei, und die Punktzahl steigt schnell. Unterscheiden sich der erste und der nächste, schick den ersten allein ab und warte auf eine längere Folge.",
-        "Wenn sich dein Auge an die drei Formen gewöhnt, wirkt der Tisch ruhiger. Die Runde dauert so oder so 45 Sekunden; die Stempel gut zu lesen gibt dir nur mehr Zeit zum Spielen."
-      ]
+        "Der goldene Brief ist die einzige Ausnahme: Er trägt keinen eigenen Stempel und passt zu allen drei, deshalb bricht eine Folge an einem goldenen Brief selten ab. Jeder andere Brief trägt genau eine der drei Formen.",
+        "Wenn sich dein Auge an die drei Formen gewöhnt, wirkt der Tisch ruhiger. Die Runde dauert höchstens 45 Sekunden; die Stempel gut zu lesen lässt dich diese Zeit nur besser nutzen."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "id": {
       "title": "Tiga stempel di meja",
@@ -88,8 +112,11 @@
         "Di Stampost hanya ada tiga stempel: bunga, bulan, dan bintang. Setiap surat memakai salah satunya, jadi matamu hanya perlu membedakan tiga bentuk. Surat terdepan menentukan tombol mana yang diketuk, dan surat di belakangnya menentukan seberapa besar kelompok bisa tumbuh.",
         "Pelajari setiap bentuk dari garis luarnya dulu. Bunga mekar menjadi kelopak, bulan melengkung jadi sabit tipis, dan bintang menampakkan ujung runcing. Saat surat datang cepat, garis luar lebih mudah ditangkap daripada detailnya, jadi lihat bentuknya, bukan warnanya.",
         "Lalu baca deretannya, bukan hanya yang terdepan. Jika tiga surat bunga berdampingan, satu ketukan mengirim ketiganya dan skor naik cepat. Jika yang depan dan berikutnya berbeda, kirim yang depan saja dan tunggu deretan lebih panjang terbentuk.",
-        "Begitu matamu terbiasa dengan tiga bentuk itu, meja terasa lebih tenang. Ronde tetap 45 detik, apa pun yang terjadi; membaca stempel dengan baik hanya memberimu lebih banyak waktu untuk bermain."
-      ]
+        "Surat emas adalah satu-satunya pengecualian: ia tidak punya stempel sendiri dan cocok dengan ketiganya, jadi satu rentetan jarang putus karena surat emas. Surat lainnya masing-masing membawa tepat satu dari tiga bentuk itu.",
+        "Begitu matamu terbiasa dengan tiga bentuk itu, meja terasa lebih tenang. Ronde berlangsung paling lama 45 detik; membaca stempel dengan baik hanya membuatmu memanfaatkan waktu itu lebih baik."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "th": {
       "title": "สามตราประทับบนโต๊ะ",
@@ -98,8 +125,11 @@
         "Stampost มีตราประทับเพียงสามแบบ คือดอกไม้ พระจันทร์ และดาว ทุกซองประทับไว้อย่างใดอย่างหนึ่ง ตาของคุณจึงแค่ต้องแยกสามรูปทรงเท่านั้น ซองหัวแถวเป็นตัวกำหนดว่าจะกดปุ่มไหน ส่วนซองที่ตามมาข้างหลังกำหนดว่าชุดจะโตได้แค่ไหน",
         "เริ่มจากจำแต่ละรูปทรงด้วยเส้นรอบนอกก่อน ดอกไม้คลี่ออกเป็นกลีบ พระจันทร์โค้งเป็นเสี้ยวบาง และดาวมีมุมแหลม เมื่อจดหมายมาเร็ว เส้นรอบนอกจะจับได้ก่อนรายละเอียด จึงมองที่รูปทรง ไม่ใช่สี",
         "จากนั้นอ่านทั้งแถว ไม่ใช่แค่หัวแถว หากซองดอกไม้สามใบเรียงติดกัน แตะครั้งเดียวก็ส่งทั้งสามและคะแนนพุ่งเร็ว หากใบหัวแถวกับใบถัดไปต่างกัน ให้ส่งแต่ใบหัวแล้วรอชุดที่ยาวขึ้นค่อยก่อตัว",
-        "เมื่อตาชินกับสามรูปทรง โต๊ะจะดูสงบขึ้นมาก ไม่ว่าอย่างไรหนึ่งรอบก็ยังคง 45 วินาที การอ่านตราได้ดีเพียงให้เวลาคุณเล่นได้มากขึ้นเท่านั้น"
-      ]
+        "จดหมายทองเป็นข้อยกเว้นเดียว มันไม่มีตราประทับของตัวเองและเข้ากับตราทั้งสามได้ ชุดจึงแทบไม่ขาดเพราะจดหมายทอง ส่วนซองอื่น ๆ ล้วนประทับไว้หนึ่งในสามรูปทรง",
+        "เมื่อตาชินกับสามรูปทรง โต๊ะจะดูสงบขึ้นมาก หนึ่งรอบใช้เวลาอย่างมาก 45 วินาที การอ่านตราได้ดีเพียงให้คุณใช้เวลานั้นได้คุ้มขึ้นเท่านั้น"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "vi": {
       "title": "Ba con dấu trên bàn",
@@ -108,8 +138,11 @@
         "Stampost chỉ có ba con dấu: hoa, trăng và sao. Mỗi lá thư mang một trong số đó, nên mắt bạn chỉ cần phân biệt ba hình. Lá đầu hàng quyết định nhấn nút nào, còn những lá phía sau quyết định lô có thể lớn đến đâu.",
         "Hãy học từng hình qua đường viền trước. Hoa xòe thành cánh, trăng uốn thành lưỡi liềm mảnh, sao lộ ra những mũi nhọn. Khi thư đến nhanh, đường viền dễ nắm bắt hơn chi tiết, nên hãy nhìn hình, đừng nhìn màu.",
         "Rồi đọc cả dãy, không chỉ lá đầu. Nếu ba lá hoa nằm liền nhau, một cú chạm gửi cả ba và điểm leo nhanh. Nếu lá đầu và lá kế khác nhau, hãy gửi riêng lá đầu và chờ một dãy dài hơn thành hình.",
-        "Khi mắt đã quen ba hình, chiếc bàn trở nên êm hơn nhiều. Dù thế nào một lượt vẫn là 45 giây; đọc dấu tốt chỉ cho bạn thêm thời gian để chơi."
-      ]
+        "Thư vàng là ngoại lệ duy nhất: nó không mang con dấu riêng và hợp với cả ba, nên một dãy hiếm khi đứt vì thư vàng. Mọi lá thư khác đều mang đúng một trong ba hình.",
+        "Khi mắt đã quen ba hình, chiếc bàn trở nên êm hơn nhiều. Một lượt kéo dài nhiều nhất 45 giây; đọc dấu tốt chỉ giúp bạn dùng quãng thời gian đó hiệu quả hơn."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     },
     "tr": {
       "title": "Masada üç damga",
@@ -118,8 +151,11 @@
         "Stampost’ta yalnızca üç damga var: çiçek, ay ve yıldız. Her mektup bunlardan birini taşır, yani gözünün ayırt etmesi gereken yalnızca üç biçim var. Öndeki mektup hangi düğmeye basacağını, arkadakiler ise destenin ne kadar büyüyebileceğini belirler.",
         "Her biçimi önce dış çizgisiyle öğren. Çiçek yapraklara açılır, ay ince bir hilale kıvrılır, yıldız sivri uçlar gösterir. Mektuplar hızlı gelirken dış çizgi ayrıntıdan daha kolay yakalanır; renge değil biçime bak.",
         "Sonra yalnızca önü değil, diziyi de oku. Üç çiçek mektubu yan yanaysa tek bir dokunuş üçünü birden gönderir ve puan hızla yükselir. Öndekiyle sıradaki farklıysa yalnızca öndekini gönder ve daha uzun bir dizinin oluşmasını bekle.",
-        "Gözün üç biçime alışınca masa çok daha sakin gelir. Tur her hâlükârda 45 saniyedir; damgaları iyi okumak yalnızca oynamak için sana daha çok zaman verir."
-      ]
+        "Altın mektup tek istisnadır: kendi damgası yoktur ve üçünün hepsine uyar, bu yüzden bir dizi altın mektup yüzünden pek bozulmaz. Diğer her mektup üç biçimden tam olarak birini taşır.",
+        "Gözün üç biçime alışınca masa çok daha sakin gelir. Tur en fazla 45 saniye sürer; damgaları iyi okumak yalnızca o zamanı daha iyi kullanmanı sağlar."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
     }
   }
 }
