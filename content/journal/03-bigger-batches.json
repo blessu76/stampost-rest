@@ -1,0 +1,137 @@
+{
+  "slug": "bigger-batches-bigger-scores",
+  "editions": {
+    "en": {
+      "title": "Bigger batches, bigger scores",
+      "summary": "One tap can send a whole run of matching letters — the longer the run, the higher the batch scores.",
+      "paragraphs": [
+        "A batch is every matching letter lined up at the front. If three flower letters sit together, one tap sends all three at once. A batch of n letters scores n(n+1)/2 points, so six together are worth far more than six sent apart.",
+        "Combos add on top. Your fourth correct stamp in a row scores ×2, and the eighth scores ×3. A wrong stamp, or 3.5 seconds with letters waiting, breaks the combo and sends the multiplier back to the start.",
+        "Watch the arrivals rail and let a run grow before you tap. Building one big batch and keeping the combo alive is how a quiet round turns into your best score."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ko": {
+      "title": "많이 묶을수록 점수가 커져요",
+      "summary": "한 번 누르면 같은 도장 봉투가 이어진 만큼 함께 나가요. 길게 묶을수록 점수가 커져요.",
+      "paragraphs": [
+        "묶음은 맨 앞에서 같은 도장으로 이어진 봉투 전부예요. 꽃 봉투 세 장이 나란히 있으면 한 번 눌러 셋을 함께 보내요. n장을 묶으면 n(n+1)/2점이라, 여섯 장을 한 번에 보내는 쪽이 따로따로 보내는 것보다 훨씬 커요.",
+        "콤보는 여기에 더해져요. 연속으로 네 번째 맞히면 ×2, 여덟 번째는 ×3이에요. 잘못 누르거나 봉투가 대기 중인 채 3.5초가 지나면 콤보가 끊겨 배수가 처음으로 돌아가요.",
+        "도착 레일을 보며 묶음을 조금 키운 뒤 누르세요. 큰 묶음 하나를 만들고 콤보를 이어 가는 것이 조용한 한 판을 최고 기록으로 바꾸는 길이에요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ja": {
+      "title": "まとめるほどスコアが伸びる",
+      "summary": "一度のタップで先頭から続く同じ封筒がまとめて出ていきます。長くまとめるほど得点が大きくなります。",
+      "paragraphs": [
+        "まとまりとは、先頭から同じスタンプでつながった封筒すべてです。花の封筒が三通並んでいれば、一度のタップで三通まとめて送れます。n通をまとめると n(n+1)/2 点なので、六通を一度に送るほうが分けて送るよりずっと大きくなります。",
+        "そこにコンボが加わります。連続で四回目に正しく押すと ×2、八回目は ×3 です。間違えるか、封筒が並んだまま3.5秒経つとコンボが切れ、倍率は最初に戻ります。",
+        "到着レーンを見ながら、まとまりを少し育ててから押しましょう。大きなまとまりを一つ作り、コンボをつなげることが、静かな一ラウンドをベストスコアに変えるコツです。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "zh-Hant": {
+      "title": "疊得越大，分數越高",
+      "summary": "輕觸一次就能把隊首連續相同的信件一起寄出，疊得越長，分數越高。",
+      "paragraphs": [
+        "一批就是隊首連在一起、印章相同的所有信件。三封花朵信件並排時，輕觸一次就能一起寄出。一批 n 封可得 n(n+1)/2 分，所以六封一起寄，遠比分開寄高得多。",
+        "連擊會再加乘。連續第四次蓋對印章為 ×2，第八次為 ×3。蓋錯印章，或有信件等候達 3.5 秒，連擊就會中斷，倍率回到起點。",
+        "看著到件軌道，讓一批先長大再出手。做出一個大批次並維持連擊，就是讓平靜的一局變成最高分的關鍵。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "es": {
+      "title": "Lotes más grandes, más puntos",
+      "summary": "Un toque envía toda una tanda de cartas iguales seguidas; cuanto más larga, más puntos vale el lote.",
+      "paragraphs": [
+        "Un lote son todas las cartas iguales seguidas al frente. Si hay tres cartas de flor juntas, un toque envía las tres a la vez. Un lote de n cartas suma n(n+1)/2 puntos, así que seis juntas valen mucho más que seis por separado.",
+        "Los combos se suman encima. El cuarto acierto seguido vale ×2, y el octavo, ×3. Un sello equivocado, o 3,5 segundos con cartas esperando, corta el combo y devuelve el multiplicador al principio.",
+        "Mira el carril de llegadas y deja crecer la tanda antes de tocar. Armar un lote grande y mantener vivo el combo es lo que convierte una partida tranquila en tu mejor marca."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "pt-BR": {
+      "title": "Lotes maiores, mais pontos",
+      "summary": "Um toque envia toda uma sequência de cartas iguais; quanto mais longa, mais pontos vale o lote.",
+      "paragraphs": [
+        "Um lote é cada carta igual em sequência na frente da fila. Se três cartas de flor estiverem juntas, um toque envia as três de uma vez. Um lote de n cartas vale n(n+1)/2 pontos, então seis juntas valem bem mais do que seis separadas.",
+        "Os combos entram por cima. O quarto acerto seguido vale ×2 e o oitavo vale ×3. Um carimbo errado, ou 3,5 segundos com cartas na fila, quebra o combo e devolve o multiplicador ao início.",
+        "Fique de olho na esteira de chegada e deixe a sequência crescer antes de tocar. Montar um lote grande e manter o combo vivo é o que transforma uma rodada calma no seu melhor resultado."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "fr": {
+      "title": "De plus gros lots, plus de points",
+      "summary": "Un seul geste envoie toute une suite de lettres identiques ; plus la suite est longue, plus le lot rapporte.",
+      "paragraphs": [
+        "Un lot, c’est toutes les lettres identiques qui se suivent en tête de file. Si trois lettres fleur sont côte à côte, un geste les envoie ensemble. Un lot de n lettres rapporte n(n+1)/2 points : six d’un coup valent bien plus que six à part.",
+        "Les combos s’ajoutent par-dessus. La quatrième réussite d’affilée vaut ×2, la huitième vaut ×3. Un mauvais tampon, ou 3,5 secondes avec des lettres en attente, brise le combo et remet le multiplicateur au départ.",
+        "Surveillez le tapis d’arrivée et laissez la suite s’allonger avant de toucher. Composer un gros lot et garder le combo en vie, voilà ce qui transforme une manche tranquille en votre meilleur score."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "de": {
+      "title": "Größere Stapel, höhere Punkte",
+      "summary": "Ein Tipp verschickt eine ganze Folge gleicher Briefe – je länger die Folge, desto mehr Punkte bringt der Stapel.",
+      "paragraphs": [
+        "Ein Stapel sind alle gleichen Briefe, die vorne aufeinanderfolgen. Liegen drei Blumenbriefe beieinander, verschickt ein Tipp alle drei auf einmal. Ein Stapel aus n Briefen bringt n(n+1)/2 Punkte, also sind sechs zusammen viel mehr wert als sechs einzeln.",
+        "Kombos kommen obendrauf. Der vierte richtige Stempel in Folge zählt ×2, der achte ×3. Ein falscher Stempel oder 3,5 Sekunden mit wartenden Briefen bricht die Kombo, und der Multiplikator beginnt von vorn.",
+        "Behalte die Ankunftsleiste im Blick und lass die Folge wachsen, bevor du tippst. Einen großen Stapel aufzubauen und die Kombo am Leben zu halten, macht aus einer ruhigen Runde deinen Bestwert."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "id": {
+      "title": "Kelompok lebih besar, skor lebih tinggi",
+      "summary": "Satu ketukan mengirim seluruh deretan surat yang sama; makin panjang deretannya, makin besar skor kelompoknya.",
+      "paragraphs": [
+        "Kelompok adalah semua surat sama yang berurutan di depan antrean. Jika tiga surat bunga berdampingan, satu ketukan mengirim ketiganya sekaligus. Kelompok berisi n surat bernilai n(n+1)/2 poin, jadi enam sekaligus jauh lebih besar daripada enam yang terpisah.",
+        "Kombo menambah di atasnya. Ketukan benar keempat berturut-turut bernilai ×2, dan yang kedelapan ×3. Salah ketuk, atau surat menunggu 3,5 detik, memutus kombo dan mengembalikan pengali ke awal.",
+        "Perhatikan jalur kedatangan dan biarkan deretan tumbuh sebelum mengetuk. Menyusun satu kelompok besar sambil menjaga kombo tetap hidup adalah cara mengubah ronde yang tenang menjadi rekor terbaikmu."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "th": {
+      "title": "ชุดใหญ่ขึ้น คะแนนสูงขึ้น",
+      "summary": "แตะครั้งเดียวส่งจดหมายลายเดียวกันที่เรียงติดกันได้ทั้งแถว ยิ่งเรียงยาว คะแนนของชุดยิ่งสูง",
+      "paragraphs": [
+        "หนึ่งชุดคือจดหมายลายเดียวกันที่เรียงติดกันอยู่หน้าแถว ถ้ามีซองตราดอกไม้สามซองอยู่ติดกัน แตะครั้งเดียวก็ส่งทั้งสามซองพร้อมกัน ชุด n ซองได้ n(n+1)/2 คะแนน หกซองพร้อมกันจึงมากกว่าส่งแยกกันมาก",
+        "คอมโบยิ่งเพิ่มขึ้นอีก กดถูกติดกันครั้งที่สี่ได้ ×2 ครั้งที่แปดได้ ×3 กดผิด หรือมีจดหมายรอนาน 3.5 วินาที คอมโบจะขาดและตัวคูณกลับไปเริ่มใหม่",
+        "ดูรางรับจดหมายและปล่อยให้แถวเรียงยาวขึ้นก่อนแตะ การสร้างชุดใหญ่หนึ่งชุดและรักษาคอมโบไว้คือวิธีเปลี่ยนรอบที่เงียบงันให้เป็นสถิติที่ดีที่สุด"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "vi": {
+      "title": "Lô càng lớn, điểm càng cao",
+      "summary": "Một lần chạm gửi cả dãy thư cùng con dấu; dãy càng dài, điểm của lô càng cao.",
+      "paragraphs": [
+        "Một lô là tất cả thư cùng con dấu xếp liền nhau ở đầu hàng. Nếu ba lá thư hoa nằm cạnh nhau, một lần chạm sẽ gửi cả ba. Lô n lá được n(n+1)/2 điểm, nên sáu lá gửi cùng lúc giá trị cao hơn hẳn sáu lá gửi rời.",
+        "Combo cộng thêm lên trên. Lần chạm đúng thứ tư liên tiếp được ×2, lần thứ tám được ×3. Sai con dấu, hoặc để thư chờ 3,5 giây, sẽ đứt combo và hệ số trở về ban đầu.",
+        "Để ý đường thư đến và chờ dãy thư dài thêm trước khi chạm. Gộp thành một lô lớn và giữ combo là cách biến lượt chơi êm ả thành kỷ lục của bạn."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "tr": {
+      "title": "Büyük deste, büyük puan",
+      "summary": "Tek dokunuş, aynı damgalı art arda mektupların tümünü gönderir; dizi uzadıkça destenin puanı artar.",
+      "paragraphs": [
+        "Bir deste, sıranın başında art arda dizilen aynı damgalı mektupların tümüdür. Üç çiçek mektubu yan yanaysa tek dokunuş üçünü birden gönderir. n mektupluk deste n(n+1)/2 puan getirir; yani altısı bir arada, altı ayrı gönderimden çok daha değerlidir.",
+        "Üstüne kombolar eklenir. Art arda dördüncü doğru damga ×2, sekizinci ×3 olur. Yanlış damga ya da mektuplar beklerken geçen 3,5 saniye komboyu bozar ve çarpan başa döner.",
+        "Geliş şeridini izle ve dokunmadan önce dizinin uzamasına izin ver. Tek büyük deste kurup komboyu canlı tutmak, sakin bir turu en iyi puanına dönüştürür."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "keeping-the-queue-moving",
+  "editions": {
+    "en": {
+      "title": "Keeping the queue moving",
+      "summary": "Six letters can wait at the red postbox. The round ends when the line overflows, so the queue is your clock.",
+      "paragraphs": [
+        "Up to six letters can wait at the postbox. If the line would pass six, the post office closes and the round ends. Watching the gap at the back of the queue matters as much as reading the front.",
+        "When the queue is nearly full, send the letters you already match instead of waiting for a bigger run. A small batch now keeps the next delivery coming; one more letter can be the one that closes the desk.",
+        "During Fever, extra arrivals are skipped instead of counting against the line, so a full queue is less dangerous for a few seconds. Use that window to clear what is waiting and start the next run clean."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ko": {
+      "title": "대기줄을 잘 흘려보내요",
+      "summary": "빨간 우체통 앞에는 봉투가 여섯 장까지 기다려요. 줄이 넘치면 한 판이 끝나니, 대기줄이 곧 시계예요.",
+      "paragraphs": [
+        "우체통 앞에는 봉투가 여섯 장까지 기다릴 수 있어요. 줄이 여섯 장을 넘으려 하면 우체국이 닫히고 판이 끝나요. 맨 앞을 읽는 것만큼 줄 뒤쪽의 빈자리를 보는 것도 중요해요.",
+        "줄이 거의 찼다면 더 큰 묶음을 기다리지 말고 지금 맞는 봉투를 보내세요. 작은 묶음이라도 지금 보내면 다음 봉투가 들어와요. 한 장만 더 와도 분류대가 닫힐 수 있어요.",
+        "피버 중에는 넘치는 봉투를 줄에 세지 않고 건너뛰어요. 그래서 몇 초 동안은 줄이 가득 차도 덜 위험해요. 그 틈에 대기 중인 봉투를 비우고 다음 묶음을 새로 시작하세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ja": {
+      "title": "待ち列を流し続ける",
+      "summary": "赤いポストの前には封筒が六通まで待てます。列があふれるとラウンドが終わるので、待ち列がそのまま時計です。",
+      "paragraphs": [
+        "ポストの前で待てるのは六通までです。列が六通を超えそうになると郵便局が閉まり、ラウンドは終わります。先頭を読むのと同じくらい、列の後ろの空きを見ることも大切です。",
+        "列がほぼいっぱいなら、大きなまとまりを待たずに今そろっている封筒を送りましょう。小さなまとまりでも今送れば次の封筒が入ります。あと一通で仕分け台が閉まることもあります。",
+        "フィーバー中は入りきらない手紙は列に数えずスキップします。だから数秒間は列が満杯でも危険が少なめです。その間に待っている封筒を片づけ、次のまとまりを新しく始めましょう。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "zh-Hant": {
+      "title": "讓隊伍持續流動",
+      "summary": "紅色郵筒前最多可等六封信。隊伍一溢出，這局就結束，所以隊伍就是你的時鐘。",
+      "paragraphs": [
+        "郵筒前最多可以等六封信。如果隊伍要超過六封，郵局就會關門，這局結束。看懂隊首的同時，也要留意隊伍後方的空位。",
+        "隊伍快滿時，別再等更大的批次，先把現在對得上的信件寄出。就算批次小，先寄出就能讓下一封進來；再多一封，分揀台可能就關了。",
+        "狂熱期間，放不下的信件會直接略過，不會算進隊伍，所以那幾秒隊伍滿了也較不危險。趁這段時間清掉等候的信件，再重新開始下一批。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "es": {
+      "title": "Mantener la fila en marcha",
+      "summary": "En el buzón rojo pueden esperar seis cartas. La partida acaba cuando la fila se desborda, así que la cola es tu reloj.",
+      "paragraphs": [
+        "En el buzón pueden esperar hasta seis cartas. Si la fila va a pasar de seis, la oficina cierra y la partida termina. Vigilar el hueco del final de la cola importa tanto como leer el principio.",
+        "Cuando la fila esté casi llena, envía las cartas que ya coincidan en lugar de esperar una tanda mayor. Un lote pequeño enviado ahora deja entrar la siguiente carta; una más puede ser la que cierre la mesa.",
+        "Durante la fiebre, los sobres que no caben se omiten en vez de contar para la fila, así que una cola llena es menos peligrosa durante unos segundos. Aprovecha ese margen para vaciar lo que espera y empezar limpio la siguiente tanda."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "pt-BR": {
+      "title": "Manter a fila andando",
+      "summary": "Até seis cartas podem esperar na caixa vermelha. A rodada acaba quando a fila transborda, então a fila é o seu relógio.",
+      "paragraphs": [
+        "Até seis cartas podem esperar na caixa de correio. Se a fila for passar de seis, o correio fecha e a rodada termina. Olhar o espaço no fim da fila importa tanto quanto ler o começo.",
+        "Quando a fila estiver quase cheia, envie as cartas que já combinam em vez de esperar uma sequência maior. Um lote pequeno agora deixa a próxima carta entrar; mais uma pode ser a que fecha a mesa.",
+        "Durante a febre, as cartas que não cabem são ignoradas em vez de contar na fila, então uma fila cheia é menos perigosa por alguns segundos. Use essa folga para esvaziar o que espera e começar a próxima sequência do zero."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "fr": {
+      "title": "Garder la file fluide",
+      "summary": "Six lettres au maximum peuvent attendre devant la boîte rouge. La partie s’arrête quand la file déborde : la file est votre horloge.",
+      "paragraphs": [
+        "Jusqu’à six lettres peuvent patienter devant la boîte aux lettres. Si la file doit dépasser six, le bureau ferme et la partie s’arrête. Surveiller la place à l’arrière de la file compte autant que lire l’avant.",
+        "Quand la file est presque pleine, envoyez les lettres déjà assorties au lieu d’attendre un plus gros lot. Un petit lot envoyé tout de suite laisse entrer la lettre suivante ; une seule de plus peut fermer le bureau.",
+        "Pendant la fièvre, les lettres qui n’entrent pas sont écartées au lieu de compter dans la file : une file pleine est donc moins dangereuse pendant quelques secondes. Profitez-en pour vider ce qui attend et repartir sur un nouveau lot."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "de": {
+      "title": "Die Schlange in Bewegung halten",
+      "summary": "Am roten Briefkasten dürfen sechs Briefe warten. Läuft die Reihe über, endet die Runde – die Schlange ist deine Uhr.",
+      "paragraphs": [
+        "Am Briefkasten dürfen bis zu sechs Briefe warten. Soll die Reihe über sechs hinausgehen, schließt die Post und die Runde endet. Auf die Lücke am Ende der Schlange zu achten ist so wichtig wie der Blick nach vorn.",
+        "Ist die Schlange fast voll, schick die Briefe ab, die schon passen, statt auf einen größeren Stapel zu warten. Ein kleiner Stapel jetzt lässt den nächsten Brief herein; ein einziger mehr kann den Tisch schließen.",
+        "Im Fieber werden überzählige Briefe übersprungen statt in der Schlange mitzuzählen, eine volle Schlange ist also kurzzeitig weniger gefährlich. Nutze die Zeit, um zu leeren, was wartet, und den nächsten Stapel frisch zu beginnen."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "id": {
+      "title": "Menjaga antrean tetap bergerak",
+      "summary": "Enam surat bisa menunggu di kotak pos merah. Ronde berakhir saat antrean meluap, jadi antrean itu jammu.",
+      "paragraphs": [
+        "Paling banyak enam surat bisa menunggu di kotak pos. Jika antrean hendak melewati enam, kantor pos tutup dan ronde berakhir. Mengawasi celah di belakang antrean sama pentingnya dengan membaca bagian depannya.",
+        "Saat antrean hampir penuh, kirim surat yang sudah cocok alih-alih menunggu deretan lebih panjang. Kelompok kecil yang dikirim sekarang membuat surat berikutnya masuk; satu surat lagi bisa jadi yang menutup meja.",
+        "Saat Fever, surat yang tidak muat dilewati alih-alih dihitung di antrean, jadi antrean penuh kurang berbahaya selama beberapa detik. Manfaatkan jeda itu untuk mengosongkan yang menunggu dan memulai deretan berikutnya dari awal."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "th": {
+      "title": "ให้คิวไหลอยู่เสมอ",
+      "summary": "ที่ตู้ไปรษณีย์สีแดงมีจดหมายรอได้หกซอง ถ้าแถวล้น รอบจะจบ คิวจึงเป็นเหมือนนาฬิกาของคุณ",
+      "paragraphs": [
+        "ที่ตู้ไปรษณีย์มีจดหมายรอได้สูงสุดหกซอง ถ้าแถวจะเกินหก ไปรษณีย์จะปิดและรอบจะจบ การดูช่องว่างท้ายแถวจึงสำคัญพอ ๆ กับการดูหัวแถว",
+        "เมื่อแถวใกล้เต็ม อย่ารอชุดที่ใหญ่กว่า ให้ส่งจดหมายที่เข้าคู่แล้วตอนนี้ แม้ชุดจะเล็ก แต่ส่งตอนนี้ก็เปิดที่ให้ซองถัดไป อีกซองเดียวอาจเป็นซองที่ปิดโต๊ะ",
+        "ช่วงฟีเวอร์ ซองที่เข้าคิวไม่ได้จะถูกข้ามโดยไม่นับรวมในแถว คิวที่เต็มจึงอันตรายน้อยลงชั่วครู่ ใช้จังหวะนี้เคลียร์ซองที่รออยู่ แล้วเริ่มชุดใหม่ให้สด"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "vi": {
+      "title": "Giữ cho hàng chờ luôn chạy",
+      "summary": "Sáu lá thư có thể chờ ở hòm thư đỏ. Lượt chơi kết thúc khi hàng tràn, nên hàng chờ chính là đồng hồ của bạn.",
+      "paragraphs": [
+        "Tối đa sáu lá thư có thể chờ ở hòm thư. Nếu hàng sắp vượt quá sáu, bưu cục đóng cửa và lượt chơi kết thúc. Để ý khoảng trống ở cuối hàng cũng quan trọng như đọc đầu hàng.",
+        "Khi hàng gần đầy, hãy gửi những lá đã khớp thay vì chờ dãy dài hơn. Một lô nhỏ gửi ngay sẽ mở chỗ cho lá tiếp theo; chỉ thêm một lá nữa cũng có thể đóng bàn.",
+        "Trong Cao trào, thư không xếp vừa bị bỏ qua thay vì tính vào hàng, nên hàng đầy bớt nguy hiểm trong vài giây. Tranh thủ khoảng đó dọn những lá đang chờ và bắt đầu dãy mới."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "tr": {
+      "title": "Sırayı akışta tutmak",
+      "summary": "Kırmızı posta kutusunda altı mektup bekleyebilir. Sıra taşarsa tur biter; yani sıra senin saatin.",
+      "paragraphs": [
+        "Posta kutusunda en çok altı mektup bekleyebilir. Sıra altıyı geçecekse postane kapanır ve tur biter. Sıranın arkasındaki boşluğu izlemek, önünü okumak kadar önemlidir.",
+        "Sıra neredeyse dolduysa daha büyük bir desteyi beklemek yerine şu an eşleşen mektupları gönder. Küçük bir deste bile şimdi gönderilirse sıradaki mektuba yer açar; bir mektup daha masayı kapatabilir.",
+        "Ateş sırasında sığmayan mektuplar sıraya sayılmadan atlanır, bu yüzden dolu sıra birkaç saniye daha az tehlikelidir. O aralığı bekleyenleri boşaltmak ve yeni desteye temiz başlamak için kullan."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    }
+  }
+}

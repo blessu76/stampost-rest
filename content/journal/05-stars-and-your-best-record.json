@@ -1,0 +1,137 @@
+{
+  "slug": "stars-and-your-best-record",
+  "editions": {
+    "en": {
+      "title": "Stars and your best record",
+      "summary": "Score 150, 300, and 450 points to earn one star each — the post office keeps your best on your device.",
+      "paragraphs": [
+        "Each round you can earn up to three stars: one at 150 points, one at 300, and one at 450. The result screen shows how far the next star is, so a narrow miss tells you exactly what to aim for next time.",
+        "Your best score and your best star rating sit side by side on the scoreboard. A meter shows how close you are to your record, and a small badge appears when you beat it.",
+        "The web game remembers your language, best score, and stars in your browser. Clear this site’s browser data to reset them. The site has no ads or analytics."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ko": {
+      "title": "별과 최고 기록",
+      "summary": "150·300·450점마다 별을 하나씩 받아요. 최고 기록은 기기에 저장돼요.",
+      "paragraphs": [
+        "한 판에서 별은 최대 세 개까지 받아요. 150점에 하나, 300점에 하나, 450점에 하나예요. 결과 화면에 다음 별까지 남은 점수가 나와서, 아깝게 놓쳐도 다음에 얼마를 노려야 할지 알 수 있어요.",
+        "최고 점수와 최고 별 개수는 점수판에 나란히 보여요. 게이지로 기록에 얼마나 가까운지 알 수 있고, 기록을 넘으면 작은 표시가 나타나요.",
+        "웹 게임은 언어와 최고 점수, 별을 브라우저에 기억해요. 이 사이트의 브라우저 데이터를 지우면 초기화할 수 있어요. 사이트에는 광고와 이용 통계 기능이 없어요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ja": {
+      "title": "星とベスト記録",
+      "summary": "150・300・450点で星を一つずつ獲得できます。ベスト記録は端末に保存されます。",
+      "paragraphs": [
+        "一ラウンドで星は最大三つです。150点で一つ、300点で一つ、450点で一つもらえます。結果画面に次の星までの残りが出るので、あと少しで届かなくても次に何点を狙えばよいか分かります。",
+        "ベストスコアと最高星数はスコアボードに並んで表示されます。メーターで記録までの距離が分かり、記録を超えると小さなバッジが出ます。",
+        "ウェブ版は言語、ベストスコア、星をブラウザに記憶します。このサイトの閲覧データを消去するとリセットできます。サイトに広告やアクセス解析はありません。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "zh-Hant": {
+      "title": "星星與你的最佳紀錄",
+      "summary": "達到 150、300、450 分各可獲得一顆星，最佳紀錄會保存在你的裝置上。",
+      "paragraphs": [
+        "每一局最多可得三顆星：150 分一顆、300 分一顆、450 分一顆。結算畫面會顯示距離下一顆星還差幾分，就算差一點沒拿到，也能知道下次該瞄準多少分。",
+        "最佳分數和最高星數會並排顯示在計分板上。計量條顯示距離紀錄還有多遠，超越紀錄時會出現一個小標記。",
+        "網頁版會在瀏覽器裡記住你的語言、最佳分數和星數。清除這個網站的瀏覽資料就能重設。網站沒有廣告或流量分析工具。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "es": {
+      "title": "Estrellas y tu mejor marca",
+      "summary": "Consigue 150, 300 y 450 puntos para ganar una estrella cada vez; tu mejor marca se guarda en tu dispositivo.",
+      "paragraphs": [
+        "En cada partida puedes ganar hasta tres estrellas: una a los 150 puntos, otra a los 300 y otra a los 450. La pantalla de resultados muestra cuánto falta para la siguiente, así que quedarte cerca te dice justo qué buscar la próxima vez.",
+        "Tu mejor puntuación y tu mejor número de estrellas aparecen juntos en el marcador. Un medidor indica lo cerca que estás de tu récord y aparece una pequeña insignia cuando lo superas.",
+        "El juego web recuerda tu idioma, tu mejor puntuación y tus estrellas en el navegador. Borra los datos de este sitio en el navegador si quieres restablecerlos. El sitio no tiene anuncios ni herramientas de análisis."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "pt-BR": {
+      "title": "Estrelas e seu melhor resultado",
+      "summary": "Faça 150, 300 e 450 pontos para ganhar uma estrela a cada marca; seu melhor resultado fica no seu dispositivo.",
+      "paragraphs": [
+        "Em cada rodada você pode ganhar até três estrelas: uma aos 150 pontos, uma aos 300 e uma aos 450. A tela de resultado mostra quanto falta para a próxima, então um quase acerto indica exatamente o alvo da próxima vez.",
+        "Sua melhor pontuação e seu melhor número de estrelas aparecem lado a lado no placar. Uma barra mostra quanto falta para o recorde, e um pequeno selo aparece quando você o supera.",
+        "A versão web guarda no navegador o seu idioma, a melhor pontuação e as estrelas. Limpe os dados deste site no navegador para zerar esses registros. O site não tem anúncios nem ferramentas de análise."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "fr": {
+      "title": "Les étoiles et votre meilleur score",
+      "summary": "Atteignez 150, 300 et 450 points pour gagner une étoile à chaque palier ; votre meilleur score reste sur votre appareil.",
+      "paragraphs": [
+        "Chaque manche permet de gagner jusqu’à trois étoiles : une à 150 points, une à 300 et une à 450. L’écran de résultat indique la distance jusqu’à la suivante, si bien qu’un échec de peu vous montre précisément l’objectif à viser ensuite.",
+        "Votre meilleur score et votre meilleur nombre d’étoiles s’affichent côte à côte sur le tableau. Une jauge indique à quel point vous approchez de votre record, et un petit badge apparaît quand vous le dépassez.",
+        "La version web mémorise votre langue, votre meilleur score et vos étoiles dans le navigateur. Pour les réinitialiser, effacez les données de ce site dans votre navigateur. Le site ne contient ni publicité ni outil de mesure d’audience."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "de": {
+      "title": "Sterne und dein Bestwert",
+      "summary": "Bei 150, 300 und 450 Punkten bekommst du je einen Stern – deinen Bestwert behält das Spiel auf deinem Gerät.",
+      "paragraphs": [
+        "Pro Runde kannst du bis zu drei Sterne holen: einen bei 150 Punkten, einen bei 300 und einen bei 450. Der Ergebnisbildschirm zeigt, wie weit der nächste entfernt ist – wer knapp scheitert, weiß also genau, worauf es nächstes Mal ankommt.",
+        "Dein Bestwert und deine höchste Sternzahl stehen nebeneinander auf der Anzeige. Ein Balken zeigt, wie nah du deinem Rekord bist. Übertriffst du ihn, erscheint ein kleines Zeichen.",
+        "Die Webversion merkt sich Sprache, Bestwert und Sterne im Browser. Um sie zurückzusetzen, lösche die Daten dieser Website im Browser. Die Website enthält keine Werbung und keine Nutzungsanalyse."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "id": {
+      "title": "Bintang dan rekor terbaikmu",
+      "summary": "Raih 150, 300, dan 450 poin untuk mendapat satu bintang tiap ambang; rekor terbaikmu tersimpan di perangkatmu.",
+      "paragraphs": [
+        "Setiap ronde kamu bisa meraih hingga tiga bintang: satu di 150 poin, satu di 300, dan satu di 450. Layar hasil menampilkan berapa lagi menuju bintang berikutnya, jadi nyaris gagal pun memberitahu dengan tepat apa yang harus dikejar berikutnya.",
+        "Skor terbaik dan jumlah bintang tertinggimu tampil berdampingan di papan skor. Indikator menunjukkan seberapa dekat kamu dengan rekor, lalu lencana kecil muncul saat kamu melampauinya.",
+        "Versi web mengingat bahasa, skor terbaik, dan bintangmu di peramban. Hapus data situs ini dari peramban untuk menyetel ulang catatan tersebut. Situs ini tidak memuat iklan atau analitik."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "th": {
+      "title": "ดาวและสถิติที่ดีที่สุดของคุณ",
+      "summary": "ทำได้ 150, 300 และ 450 คะแนนเพื่อรับดาวดวงละหนึ่งดวง สถิติที่ดีที่สุดเก็บไว้บนอุปกรณ์ของคุณ",
+      "paragraphs": [
+        "แต่ละรอบคุณรับดาวได้สูงสุดสามดวง หนึ่งดวงที่ 150 คะแนน หนึ่งดวงที่ 300 และหนึ่งดวงที่ 450 หน้าผลลัพธ์บอกว่าอีกเท่าไรถึงดาวถัดไป พลาดไปนิดก็ยังรู้ว่าครั้งหน้าควรตั้งเป้าเท่าไร",
+        "คะแนนสูงสุดและจำนวนดาวสูงสุดแสดงเคียงกันบนกระดานคะแนน แถบแสดงว่าคุณเข้าใกล้สถิติแค่ไหน และจะมีตราเล็ก ๆ ขึ้นเมื่อคุณทำลายสถิติได้",
+        "เว็บเกมจำภาษา คะแนนสูงสุด และดาวไว้ในเบราว์เซอร์ หากต้องการรีเซ็ต ให้ล้างข้อมูลของเว็บไซต์นี้ในเบราว์เซอร์ เว็บไซต์ไม่มีโฆษณาหรือการวิเคราะห์การใช้งาน"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "vi": {
+      "title": "Ngôi sao và kỷ lục của bạn",
+      "summary": "Đạt 150, 300 và 450 điểm để nhận mỗi mốc một ngôi sao; kỷ lục của bạn được lưu trên thiết bị.",
+      "paragraphs": [
+        "Mỗi lượt bạn có thể nhận tối đa ba ngôi sao: một ở 150 điểm, một ở 300 và một ở 450. Màn hình kết quả cho biết còn cách ngôi sao kế tiếp bao nhiêu, nên suýt không đạt cũng cho bạn biết chính xác lần sau cần nhắm bao nhiêu.",
+        "Điểm cao nhất và số sao cao nhất hiện cạnh nhau trên bảng điểm. Một thanh cho thấy bạn còn cách kỷ lục bao xa, và một huy hiệu nhỏ xuất hiện khi bạn vượt qua kỷ lục.",
+        "Bản web ghi nhớ ngôn ngữ, điểm cao nhất và số sao trong trình duyệt. Hãy xóa dữ liệu của trang web này trong trình duyệt để đặt lại các mục đó. Trang web không có quảng cáo hay công cụ phân tích."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "tr": {
+      "title": "Yıldızlar ve en iyi rekorun",
+      "summary": "150, 300 ve 450 puanda birer yıldız kazanırsın; en iyi rekorun cihazında saklanır.",
+      "paragraphs": [
+        "Her turda en fazla üç yıldız kazanabilirsin: biri 150 puanda, biri 300'de, biri 450'de. Sonuç ekranı bir sonrakine ne kadar kaldığını gösterir; kıl payı kaçırsan bile bir dahaki sefere tam olarak neyi hedefleyeceğini bilirsin.",
+        "En iyi puanınla en yüksek yıldız sayın skor tablosunda yan yana durur. Bir gösterge rekoruna ne kadar yaklaştığını gösterir, rekoru geçince küçük bir rozet belirir.",
+        "Web sürümü dilini, en iyi puanını ve yıldızlarını tarayıcında hatırlar. Bu kayıtları sıfırlamak için tarayıcında bu sitenin verilerini temizle. Sitede reklam veya analiz aracı yok."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "the-feel-of-a-good-stamp",
+  "editions": {
+    "en": {
+      "title": "The feel of a good stamp",
+      "summary": "A steady tap on the right button, a little feedback with each stamp — the round has a rhythm of its own.",
+      "paragraphs": [
+        "The desk is simple on purpose: a red postbox, a row of stamp buttons, and letters in order. Your whole job is to tap the stamp that matches the front letter, again and again, until the round ends.",
+        "On phones whose browsers support vibration, a single letter gives a short buzz and a big batch can give a longer one. You may also feel a longer buzz when you miss or trigger Fever.",
+        "That is why a calm rhythm beats frantic tapping. Steady taps let the batch grow and the combo hold, while rushed ones trip on the wrong stamp and cut the run short."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ko": {
+      "title": "좋은 도장의 손맛",
+      "summary": "맞는 버튼을 또박또박 누르고 도장마다 반응을 느껴요. 한 판에는 손끝의 리듬이 있어요.",
+      "paragraphs": [
+        "분류대는 일부러 단출해요. 빨간 우체통, 도장 버튼 한 줄, 순서대로 놓인 봉투뿐이에요. 할 일은 맨 앞 봉투와 같은 도장을, 판이 끝날 때까지 계속 누르는 것뿐이에요.",
+        "진동을 지원하는 휴대폰 브라우저에서는 한 장을 보낼 때 짧게 울리고, 큰 묶음을 보낼 때는 더 길게 울릴 수 있어요. 잘못 누르거나 피버가 시작될 때도 긴 진동이 올 수 있어요.",
+        "그래서 마구 누르기보다 고른 리듬이 이겨요. 또박또박 누르면 묶음이 자라고 콤보가 이어지지만, 급하게 누르면 다른 도장에 걸려 흐름이 끊겨요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "ja": {
+      "title": "いいスタンプの手ざわり",
+      "summary": "合うボタンをきちんと押すと、スタンプのたびに反応が返ってきます。一ラウンドには指先のリズムがあります。",
+      "paragraphs": [
+        "仕分け台はあえて素っ気ないつくりです。赤いポスト、スタンプボタンの列、順番に並ぶ封筒だけ。やることは、先頭の封筒と同じスタンプをラウンドが終わるまで押し続けることだけです。",
+        "振動に対応したスマートフォンのブラウザでは、一通送ると短く振動し、大きなまとまりを送ると長めに振動することがあります。押し間違えたときやフィーバーが始まったときも、長めに振動することがあります。",
+        "だからこそ、やたらに連打するより落ち着いたリズムが勝ちます。一定のテンポで押せばまとまりが育ち、コンボも続きますが、慌てて押すと違うスタンプに触れて流れが切れます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "zh-Hant": {
+      "title": "蓋好印章的手感",
+      "summary": "穩穩按下正確的按鈕，每次蓋章都有回饋。每一局都有指尖的節奏。",
+      "paragraphs": [
+        "分揀台刻意做得很簡單：一個紅色郵筒、一排印章按鈕，還有依序排列的信件。你唯一要做的，就是不斷按下與隊首信件相同的印章，直到這一局結束。",
+        "在支援震動的手機瀏覽器裡，寄出一封信時會短暫震動，寄出一大批信時可能震得久一些。蓋錯或觸發狂熱時，也可能有較長的震動。",
+        "所以沉穩的節奏勝過猛敲。穩定的按法能讓批次長大、連擊延續；急躁出手則容易碰到錯的印章，讓節奏中斷。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "es": {
+      "title": "La sensación de un buen sello",
+      "summary": "Un toque firme en el botón correcto y una pequeña respuesta con cada sello: la partida tiene un ritmo propio.",
+      "paragraphs": [
+        "La mesa es sencilla a propósito: un buzón rojo, una fila de botones de sello y las cartas en orden. Todo lo que haces es tocar el sello que coincide con la primera carta, una y otra vez, hasta que acaba la partida.",
+        "Si el navegador del móvil admite la vibración, enviar una carta produce una vibración breve y un lote grande puede producir una más larga. También puedes notar una vibración más larga al fallar o al activar la fiebre.",
+        "Por eso un ritmo tranquilo gana a machacar la pantalla. Los toques constantes dejan crecer el lote y mantener el combo; los apresurados tropiezan con el sello equivocado y cortan la racha."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "pt-BR": {
+      "title": "A sensação de um bom carimbo",
+      "summary": "Um toque firme no botão certo e uma pequena resposta a cada carimbo: a rodada tem seu próprio ritmo.",
+      "paragraphs": [
+        "A mesa é simples de propósito: uma caixa vermelha, uma fileira de botões de carimbo e as cartas em ordem. Sua tarefa é tocar no carimbo igual ao da primeira carta, sem parar, até a rodada acabar.",
+        "Se o navegador do celular oferecer suporte à vibração, enviar uma carta gera uma vibração curta e um lote grande pode gerar uma mais longa. Um erro ou o início da febre também pode dar uma vibração mais longa.",
+        "Por isso um ritmo tranquilo vence a batida afobada. Toques constantes deixam o lote crescer e o combo continuar; toques apressados esbarram no carimbo errado e cortam a sequência."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "fr": {
+      "title": "Le toucher d’un bon tampon",
+      "summary": "Un geste net sur le bon bouton, une petite réaction à chaque tampon : la manche a son propre rythme.",
+      "paragraphs": [
+        "La table est simple à dessein : une boîte rouge, une rangée de boutons de tampon et les lettres dans l’ordre. Tout ce que vous faites, c’est toucher le tampon de la première lettre, encore et encore, jusqu’à la fin de la manche.",
+        "Sur un téléphone dont le navigateur gère la vibration, une seule lettre donne une courte vibration et un gros lot peut en donner une plus longue. Une erreur ou le déclenchement de la fièvre peut aussi produire une vibration plus longue.",
+        "C’est pourquoi un rythme calme l’emporte sur le tapotement frénétique. Des gestes réguliers laissent le lot grandir et le combo tenir ; les gestes pressés butent sur le mauvais tampon et coupent la série."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "de": {
+      "title": "Das Gefühl eines guten Stempels",
+      "summary": "Ein sicherer Tipp auf die richtige Taste und eine kleine Rückmeldung bei jedem Stempel: Die Runde hat ihren eigenen Rhythmus.",
+      "paragraphs": [
+        "Der Tisch ist bewusst schlicht: ein roter Briefkasten, eine Reihe Stempeltasten und die Briefe der Reihe nach. Deine Aufgabe ist es, immer wieder den Stempel des vordersten Briefs zu tippen, bis die Runde vorbei ist.",
+        "Unterstützt dein Handy-Browser Vibrationen, vibriert er beim Abschicken eines einzelnen Briefs kurz und bei einem großen Stapel möglicherweise länger. Auch bei einem Fehler oder zu Beginn des Fiebers kann die Vibration länger dauern.",
+        "Darum schlägt ein ruhiger Rhythmus das hektische Klopfen. Gleichmäßige Tipps lassen den Stapel wachsen und die Kombo halten; übereilte Tipps treffen den falschen Stempel und reißen die Serie ab."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "id": {
+      "title": "Sensasi cap yang mantap",
+      "summary": "Ketukan mantap di tombol yang benar dan sedikit respons tiap kali menstempel: setiap ronde punya ritmenya sendiri.",
+      "paragraphs": [
+        "Mejanya sengaja dibuat sederhana: kotak pos merah, sederet tombol stempel, dan surat yang berurutan. Tugasmu hanya mengetuk stempel yang cocok dengan surat terdepan, terus-menerus, sampai ronde berakhir.",
+        "Jika peramban ponsel mendukung getaran, mengirim satu surat memberi getaran singkat dan mengirim kelompok besar bisa memberi getaran lebih lama. Getaran juga bisa lebih lama saat kamu salah mengetuk atau memicu Fever.",
+        "Karena itu ritme yang tenang mengalahkan ketukan terburu-buru. Ketukan tetap membuat kelompok tumbuh dan kombo bertahan; ketukan tergesa menabrak stempel salah dan memutus rentetan."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "th": {
+      "title": "สัมผัสของการประทับที่ดี",
+      "summary": "แตะปุ่มให้ตรงและรับการตอบสนองเล็ก ๆ ทุกครั้งที่ประทับตรา แต่ละรอบจึงมีจังหวะของตัวเอง",
+      "paragraphs": [
+        "โต๊ะถูกทำให้เรียบง่ายโดยตั้งใจ มีตู้ไปรษณีย์สีแดง ปุ่มตราประทับหนึ่งแถว และจดหมายที่เรียงตามลำดับ สิ่งที่คุณทำคือกดตราประทับที่ตรงกับซองแรกซ้ำ ๆ จนจบรอบ",
+        "ถ้าเบราว์เซอร์บนมือถือรองรับการสั่น เมื่อส่งหนึ่งซองจะสั่นสั้น ๆ และเมื่อส่งชุดใหญ่อาจสั่นนานขึ้น กดผิดหรือเริ่มฟีเวอร์ก็อาจทำให้สั่นนานขึ้นเช่นกัน",
+        "จังหวะที่นิ่งจึงชนะการกดรัว ๆ กดสม่ำเสมอทำให้ชุดใหญ่ขึ้นและคอมโบต่อเนื่อง แต่กดรีบ ๆ จะพลาดไปโดนตราผิดและขาดจังหวะ"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "vi": {
+      "title": "Cảm giác của một cú đóng dấu chuẩn",
+      "summary": "Chạm dứt khoát vào đúng nút và cảm nhận phản hồi sau mỗi lần đóng dấu. Mỗi lượt có nhịp điệu riêng.",
+      "paragraphs": [
+        "Bàn phân loại được làm đơn giản có chủ đích: hòm thư đỏ, một hàng nút con dấu, và thư xếp theo thứ tự. Việc của bạn chỉ là chạm vào con dấu khớp với lá thư đầu hàng, lặp đi lặp lại, cho tới khi lượt chơi kết thúc.",
+        "Nếu trình duyệt trên điện thoại hỗ trợ rung, gửi một lá thư sẽ tạo một nhịp rung ngắn, còn gửi một lô lớn có thể tạo nhịp rung dài hơn. Bạn cũng có thể cảm thấy rung lâu hơn khi chạm sai hoặc kích hoạt Cao trào.",
+        "Vì thế nhịp điệu điềm tĩnh thắng việc bấm cuống. Chạm đều đặn để lô lớn lên và combo giữ được; chạm vội dễ vướng sai con dấu và làm đứt mạch."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    },
+    "tr": {
+      "title": "İyi bir damganın hissi",
+      "summary": "Doğru düğmeye kararlı bir dokunuş ve her damgada küçük bir geri bildirim: her turun kendine özgü bir ritmi var.",
+      "paragraphs": [
+        "Masa bilerek sade tutulmuş: kırmızı bir posta kutusu, bir sıra damga düğmesi ve sıraya dizilmiş mektuplar. Tek işin, tur bitene kadar öndeki mektupla aynı damgaya tekrar tekrar dokunmak.",
+        "Telefonunun tarayıcısı titreşimi destekliyorsa tek mektup gönderdiğinde kısa, büyük bir deste gönderdiğinde ise daha uzun bir titreşim hissedebilirsin. Yanlış damgaya dokunduğunda veya Ateş’i başlattığında da titreşim daha uzun sürebilir.",
+        "Bu yüzden sakin bir ritim, çılgınca basmaktan iyidir. Düzenli dokunuşlar desteyi büyütür ve komboyu sürdürür; aceleci olanlar yanlış damgaya çarpıp seriyi koparır."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-12"
+    }
+  }
+}
