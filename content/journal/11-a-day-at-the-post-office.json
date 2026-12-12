@@ -1,0 +1,125 @@
+{
+  "slug": "a-day-at-the-post-office",
+  "editions": {
+    "en": {
+      "title": "A day at the post office",
+      "summary": "Every 45-second round is a small working day: the desk opens, the mail piles up, and the shutter comes down.",
+      "paragraphs": [
+        "Press start and the day begins. The first letters slide in one at a time, easy to read, and the desk feels unhurried. This is the calm morning of a round, when a long batch can grow with care.",
+        "Then the rush arrives. Letters come in twos and threes, the queue creeps toward the back of the postbox, and the pace quickens. Fever may open here, doubling every batch. This is the middle of the day, and it rewards a steady hand over a hurried one.",
+        "Near the end the pace is at its fastest. What is left is to keep the line clear and let the small batches add up. When the clock runs out, the desk closes with a soft result screen showing the score, the best batch, and the best combo.",
+        "Every round tells that same little story — a quiet opening, a busy middle, a last push to the whistle. Win or lose, the post office opens again on the next tap. It is a game with no ads and no accounts, happy to take one more short day whenever you have 45 seconds."
+      ]
+    },
+    "ko": {
+      "title": "우체국의 하루",
+      "summary": "45초 한 판이 곧 작은 하루예요. 분류대가 열리고, 우편물이 밀려들고, 셔터가 내려가요.",
+      "paragraphs": [
+        "시작을 누르면 하루가 열려요. 첫 봉투가 한 장씩 미끄러져 들어와 읽기 쉽고 분류대는 한가해요. 한 판의 조용한 아침이에요. 이때는 긴 묶음을 차분히 키울 수 있어요.",
+        "그러다 붐비는 시간이 와요. 봉투가 두 장 세 장씩 들어오고 대기줄이 우체통 뒤쪽으로 차오르며 속도가 붙어요. 여기서 피버가 열리면 모든 묶음이 두 배가 돼요. 하루의 한낮이고, 급한 손보다 꾸준한 손을 반겨요.",
+        "끝자락엔 속도가 가장 빨라요. 남은 일은 줄을 비우고 작은 묶음을 차곡차곡 쌓는 거예요. 시계가 다 되면 분류대가 닫히고, 점수와 최대 묶음, 최고 콤보가 담긴 부드러운 결과 화면이 떠요.",
+        "한 판마다 같은 작은 이야기가 흘러요. 조용한 아침, 분주한 한낮, 휘슬 직전의 마지막 힘. 이기든 지든 다음 손짓에 우체국은 다시 문을 열어요. 광고도 계정도 없는 게임이라, 45초만 있으면 짧은 하루 하나를 언제든 받아 줘요."
+      ]
+    },
+    "ja": {
+      "title": "郵便局の一日",
+      "summary": "45秒の一ラウンドは小さな一日。仕分け台が開き、郵便があふれ、シャッターが下ります。",
+      "paragraphs": [
+        "スタートを押すと一日が始まります。最初の封筒は一枚ずつ入ってきて読みやすく、台はのんびりしています。ラウンドの静かな朝です。この時間は長いまとまりを丁寧に育てられます。",
+        "やがて混雑が来ます。封筒が二枚三枚と届き、列がポストの奥へ伸び、速さが増します。ここでフィーバーが開けば、どのまとまりも二倍です。一日の真昼で、慌てた手より一定の手を歓迎します。",
+        "終盤は最も速い時間です。残る仕事は列を空け、小さなまとまりを積み上げること。時計が尽きると台が閉じ、スコアと最大まとまり、最高コンボを映した柔らかな結果画面が出ます。",
+        "どのラウンドも同じ小さな物語を語ります。静かな朝、忙しい真昼、笛の直前の最後の一押し。勝っても負けても、次のひとかきで郵便局は再び開きます。広告もアカウントもないゲームなので、45秒あれば小さな一日をいつでも受け取ってくれます。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "郵局的一天",
+      "summary": "每個 45 秒的回合都是小小的一天：分揀台開張、郵件堆起、鐵門拉下。",
+      "paragraphs": [
+        "按下開始，一天就展開了。最初的幾封信一封封滑進來，好讀又從容，分揀台顯得悠閒。這是一局裡清靜的早晨，可以細心養出一長批。",
+        "接著忙碌時段來了。信件兩封三封地湧入，隊伍朝郵筒後方爬升，節奏加快。狂熱可能在這裡開啟，讓每一批都加倍。這是一天的正午，偏愛穩定的手，而不是慌亂的手。",
+        "接近尾聲時節奏最快。剩下要做的，就是保持隊伍暢通，讓小批次慢慢累積。時間耗盡，分揀台收攤，柔和的結算畫面映出分數、最大批次和最高連擊。",
+        "每一局都說著同樣的小故事：清靜的早晨、忙碌的正午、哨聲前的最後一搏。無論輸贏，下一次出手郵局又會開門。這是沒有廣告、沒有帳號的遊戲，只要你有 45 秒，隨時都願意再收下一個短暫的一天。"
+      ]
+    },
+    "es": {
+      "title": "Un día en la oficina de correos",
+      "summary": "Cada ronda de 45 segundos es un pequeño día de trabajo: la mesa abre, el correo se acumula y baja la persiana.",
+      "paragraphs": [
+        "Pulsa empezar y comienza el día. Las primeras cartas entran de una en una, fáciles de leer, y la mesa parece sin prisa. Es la mañana tranquila de la ronda, cuando puede crecer un lote largo con cuidado.",
+        "Luego llega la hora punta. Las cartas entran de dos en tres, la fila avanza hacia el fondo del buzón y el ritmo se acelera. El Fiebre puede abrirse aquí, doblando cada lote. Es el mediodía, y prefiere una mano firme a una apresurada.",
+        "Cerca del final el ritmo es el más alto. Lo que queda es mantener la fila despejada y dejar que los lotes pequeños se sumen. Cuando se acaba el tiempo, la mesa cierra con una pantalla suave que muestra la puntuación, el mejor lote y el mejor combo.",
+        "Cada ronda cuenta esa misma pequeña historia: un arranque tranquilo, un mediodía ajetreado, un último empujón hasta el silbato. Ganes o pierdas, la oficina abre otra vez al siguiente toque. Es un juego sin anuncios y sin cuentas, dispuesto a aceptar un día corto más siempre que tengas 45 segundos."
+      ]
+    },
+    "pt-BR": {
+      "title": "Um dia no correio",
+      "summary": "Cada rodada de 45 segundos é um pequeno dia de trabalho: a mesa abre, a correspondência se acumula e a porta baixa.",
+      "paragraphs": [
+        "Aperte começar e o dia começa. As primeiras cartas entram uma a uma, fáceis de ler, e a mesa parece sem pressa. É a manhã tranquila da rodada, quando um lote longo pode crescer com cuidado.",
+        "Depois chega o corre-corre. As cartas entram de duas em três, a fila avança para o fundo da caixa e o ritmo acelera. O Febre pode abrir aqui, dobrando cada lote. É o meio-dia, e ele prefere uma mão firme a uma apressada.",
+        "Perto do fim o ritmo é o mais alto. O que resta é manter a fila livre e deixar os lotes pequenos se somarem. Quando o tempo acaba, a mesa fecha com uma tela suave mostrando a pontuação, o maior lote e o melhor combo.",
+        "Cada rodada conta essa mesma pequena história: uma abertura calma, um meio-dia agitado, um último esforço até o apito. Ganhe ou perca, o correio abre de novo no próximo toque. É um jogo sem anúncios e sem contas, disposto a aceitar mais um dia curto sempre que você tiver 45 segundos."
+      ]
+    },
+    "fr": {
+      "title": "Une journée au bureau de poste",
+      "summary": "Chaque manche de 45 secondes est une petite journée de travail : le bureau ouvre, le courrier s’accumule, le rideau tombe.",
+      "paragraphs": [
+        "Appuyez sur commencer et la journée débute. Les premières lettres glissent une à une, faciles à lire, et le bureau paraît sans hâte. C’est le matin tranquille de la manche, où un long lot peut grandir avec soin.",
+        "Puis l’affluence arrive. Les lettres entrent deux par trois, la file gagne le fond de la boîte et le rythme s’accélère. La Fièvre peut s’ouvrir ici, doublant chaque lot. C’est le milieu de journée, et il préfère une main régulière à une main pressée.",
+        "Vers la fin, le rythme est à son comble. Il reste à garder la file dégagée et à laisser les petits lots s’additionner. Quand le temps s’achève, le bureau ferme sur un écran doux qui montre le score, le meilleur lot et le meilleur combo.",
+        "Chaque manche raconte cette même petite histoire : une ouverture calme, un milieu affairé, un dernier effort jusqu’au coup de sifflet. Gagné ou perdu, le bureau rouvre au geste suivant. C’est un jeu sans publicité ni compte, prêt à accepter une petite journée de plus dès que vous avez 45 secondes."
+      ]
+    },
+    "de": {
+      "title": "Ein Tag im Postamt",
+      "summary": "Jede 45-Sekunden-Runde ist ein kleiner Arbeitstag: Der Tisch öffnet, die Post türmt sich, der Rolladen fällt.",
+      "paragraphs": [
+        "Drück auf Start, und der Tag beginnt. Die ersten Briefe gleiten einzeln herein, leicht zu lesen, und der Tisch wirkt gemächlich. Das ist der ruhige Morgen einer Runde, an dem ein langer Stapel sorgsam wachsen kann.",
+        "Dann kommt der Ansturm. Briefe kommen zu zweit und zu dritt, die Schlange kriecht zum hinteren Ende des Briefkastens, und das Tempo zieht an. Hier kann das Fieber aufgehen und jeden Stapel verdoppeln. Das ist der Mittag des Tages, und er belohnt eine ruhige Hand mehr als eine gehetzte.",
+        "Gegen Ende ist das Tempo am höchsten. Was bleibt, ist die Reihe frei zu halten und die kleinen Stapel sich summieren zu lassen. Läuft die Zeit ab, schließt der Tisch mit einem sanften Ergebnisbild, das Punktzahl, größten Stapel und beste Kombo zeigt.",
+        "Jede Runde erzählt dieselbe kleine Geschichte: ein ruhiger Auftakt, ein geschäftiger Mittag, ein letzter Schub bis zum Pfiff. Ob gewonnen oder verloren, das Postamt öffnet beim nächsten Tippen wieder. Es ist ein Spiel ohne Werbung und ohne Konto, das jederzeit gern noch einen kurzen Tag annimmt, wenn du 45 Sekunden hast."
+      ]
+    },
+    "id": {
+      "title": "Sehari di kantor pos",
+      "summary": "Setiap ronde 45 detik adalah hari kerja kecil: meja dibuka, surat menumpuk, dan pintu rol ditutup.",
+      "paragraphs": [
+        "Tekan mulai dan hari pun dimulai. Surat pertama masuk satu per satu, mudah dibaca, dan meja terasa santai. Inilah pagi yang tenang dalam satu ronde, saat kelompok panjang bisa tumbuh dengan hati-hati.",
+        "Lalu datang jam sibuk. Surat masuk dua dan tiga sekaligus, antrean merayap ke belakang kotak pos, dan tempo makin cepat. Fever bisa terbuka di sini, menggandakan setiap kelompok. Inilah tengah hari, dan ia lebih menyukai tangan yang stabil daripada tangan yang tergesa.",
+        "Menjelang akhir, tempo paling tinggi. Yang tersisa adalah menjaga antrean tetap lancar dan membiarkan kelompok kecil menumpuk. Saat waktu habis, meja menutup dengan layar hasil yang lembut, menampilkan skor, kelompok terbesar, dan kombo terbaik.",
+        "Setiap ronde menuturkan kisah kecil yang sama: pembukaan yang tenang, tengah hari yang sibuk, dorongan terakhir hingga peluit. Menang atau kalah, kantor pos kembali buka pada ketukan berikutnya. Ini game tanpa iklan dan tanpa akun, siap menerima satu hari singkat lagi kapan pun kamu punya 45 detik."
+      ]
+    },
+    "th": {
+      "title": "หนึ่งวันในที่ทำการไปรษณีย์",
+      "summary": "แต่ละรอบ 45 วินาทีคือวันทำงานเล็ก ๆ โต๊ะเปิด จดหมายกองขึ้น แล้วม้วนเหล็กลง",
+      "paragraphs": [
+        "กดเริ่มแล้ววันก็เริ่มขึ้น จดหมายแรกเลื่อนเข้ามาทีละใบ อ่านง่าย และโต๊ะดูสบาย ๆ นี่คือเช้าที่เงียบสงบของหนึ่งรอบ ช่วงที่ชุดยาวค่อย ๆ โตได้อย่างใจเย็น",
+        "จากนั้นช่วงเร่งรีบก็มาถึง จดหมายเข้ามาสองสามใบ คิวคืบไปทางหลังตู้ไปรษณีย์ และจังหวะเร็วขึ้น ฟีเวอร์อาจเปิดตรงนี้ ทำให้ทุกชุดเป็นสองเท่า นี่คือเที่ยงวัน และมันชอบมือที่มั่นคงมากกว่ามือที่รีบร้อน",
+        "ช่วงท้ายจังหวะเร็วที่สุด สิ่งที่เหลือคือรักษาคิวให้โล่งและปล่อยให้ชุดเล็ก ๆ สะสมกัน เมื่อหมดเวลา โต๊ะจะปิดพร้อมหน้าผลลัพธ์นุ่มนวลที่บอกคะแนน ชุดที่ใหญ่ที่สุด และคอมโบที่ดีที่สุด",
+        "ทุกรอบเล่าเรื่องเล็ก ๆ เรื่องเดียวกัน เปิดฉากเงียบ ๆ เที่ยงวันที่วุ่นวาย และการผลักครั้งสุดท้ายจนถึงนกหวีด ไม่แพ้หรือชนะ ไปรษณีย์ก็เปิดอีกครั้งในการแตะครั้งถัดไป เป็นเกมที่ไม่มีโฆษณาและไม่มีบัญชี พร้อมรับวันสั้น ๆ อีกวันเมื่อใดก็ตามที่คุณมี 45 วินาที"
+      ]
+    },
+    "vi": {
+      "title": "Một ngày ở bưu cục",
+      "summary": "Mỗi lượt 45 giây là một ngày làm việc nhỏ: mặt bàn mở ra, thư chất đống, rồi cửa cuốn hạ xuống.",
+      "paragraphs": [
+        "Nhấn bắt đầu và ngày mới bắt đầu. Những lá thư đầu trượt vào từng lá một, dễ đọc, và mặt bàn có vẻ thong thả. Đây là buổi sáng yên ả của một lượt, khi một lô dài có thể lớn lên cẩn thận.",
+        "Rồi giờ cao điểm ập đến. Thư vào hai ba lá một, hàng len về phía cuối hòm thư và nhịp độ nhanh dần. Fever có thể mở ra ở đây, nhân đôi mọi lô. Đây là giữa trưa của một ngày, và nó chuộng bàn tay đều đặn hơn bàn tay vội vàng.",
+        "Gần cuối, nhịp độ nhanh nhất. Việc còn lại là giữ hàng thông thoáng và để các lô nhỏ cộng dồn. Khi đồng hồ hết, mặt bàn khép lại với màn hình kết quả dịu dàng, hiện điểm, lô lớn nhất và combo tốt nhất.",
+        "Mỗi lượt kể cùng một câu chuyện nhỏ: mở đầu yên ả, giữa trưa bận rộn, một cú gắng cuối tới tiếng còi. Thắng hay thua, bưu cục lại mở ra ở cú chạm kế tiếp. Đây là trò chơi không quảng cáo và không tài khoản, sẵn sàng nhận thêm một ngày ngắn bất cứ khi nào bạn có 45 giây."
+      ]
+    },
+    "tr": {
+      "title": "Postanede bir gün",
+      "summary": "Her 45 saniyelik tur küçük bir iş günüdür: masa açılır, posta birikir, kepenk iner.",
+      "paragraphs": [
+        "Başla’ya bas ve gün başlar. İlk mektuplar teker teker kayar, okunması kolaydır ve masa acele etmez. Bu, turun sakin sabahıdır; uzun bir deste özenle büyüyebilir.",
+        "Sonra yoğunluk gelir. Mektuplar ikişer üçer girer, sıra posta kutusunun arkasına doğru ilerler ve tempo hızlanır. Ateş burada açılıp her desteyi iki katına çıkarabilir. Günün ortasıdır ve telaşlı bir elden çok istikrarlı bir eli sever.",
+        "Sona doğru tempo en yüksektir. Geriye sırayı açık tutmak ve küçük destelerin toplanmasına izin vermek kalır. Süre dolunca masa, puanı, en büyük desteyi ve en iyi komboyu gösteren yumuşak bir sonuç ekranıyla kapanır.",
+        "Her tur aynı küçük hikâyeyi anlatır: sakin bir açılış, yoğun bir öğle, düdüğe kadar son bir hamle. Kazansan da kaybetsen de postane bir sonraki dokunuşta yeniden açılır. Reklamsız ve hesapsız bir oyundur; 45 saniyen olduğunda bir kısa günü daha memnuniyetle kabul eder."
+      ]
+    }
+  }
+}
