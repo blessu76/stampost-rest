@@ -3,7 +3,7 @@
   "editions": {
     "en": {
       "title": "Opening Fever",
-      "summary": "Deliver eighteen letters and the desk speeds up for six golden seconds — every batch worth double.",
+      "summary": "Deliver eighteen letters and the desk speeds up for six bright seconds — every batch worth double.",
       "paragraphs": [
         "Fever is the busiest stretch of a round. A gauge fills with every letter you deliver while the Fever is off; once it reaches eighteen, the desk lights up for six seconds and every batch you send scores double. It is the best window to turn a steady round into a big score.",
         "The speed is the point. Letters arrive faster while Fever runs, so the queue fills quickly and the next delivery keeps coming. Keep tapping through it and let each batch land on the doubled points.",
@@ -11,11 +11,11 @@
         "Do not save Fever for a perfect moment — it comes from the letters you deliver with the Fever off, not from a button. The gauge empties when the six seconds end, so from there every new letter starts filling it again."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "ko": {
       "title": "피버 타임 열기",
-      "summary": "편지 18장을 배달하면 6초 동안 분류대가 빨라지고, 모든 묶음 점수가 두 배가 돼요.",
+      "summary": "피버 밖에서 편지 18장을 배달하면 6초 동안 분류대가 빨라지고, 모든 묶음 점수가 두 배가 돼요.",
       "paragraphs": [
         "피버는 한 판에서 가장 분주한 구간이에요. 피버가 아닐 때 배달한 봉투마다 게이지가 차오르고, 18장에 닿으면 6초 동안 분류대에 불이 들어오며 보내는 묶음마다 점수가 두 배가 돼요. 차분한 한 판을 큰 점수로 바꾸기 가장 좋은 순간이에요.",
         "속도가 핵심이에요. 피버 동안에는 봉투가 더 빠르게 들어와서 줄이 금방 차고 다음 배달이 계속 이어져요. 계속 눌러 가며 묶음마다 두 배 점수를 쌓으세요.",
@@ -23,11 +23,11 @@
         "피버를 완벽한 순간까지 아껴 두지 마세요. 피버는 버튼이 아니라 피버가 아닐 때 배달한 봉투에서 나와요. 6초가 끝나면 게이지가 비워져서, 그때부터 새로 배달하는 봉투가 다시 게이지를 채워요."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "ja": {
       "title": "フィーバーを開く",
-      "summary": "手紙を18通届けると、6秒間だけ仕分け台が速くなり、どのまとまりも点数が二倍になります。",
+      "summary": "フィーバー以外で手紙を18通届けると、6秒間だけ仕分け台が速くなり、どのまとまりも点数が二倍になります。",
       "paragraphs": [
         "フィーバーは一ラウンドで一番忙しい時間帯です。フィーバーでない間に届けた一通ごとにゲージがたまり、18通に達すると仕分け台が6秒間光り、送るまとまりすべての点数が二倍になります。落ち着いたラウンドを大きなスコアに変える最良の場面です。",
         "大事なのは速さです。フィーバー中は封筒が速く届くので、列はすぐ埋まり次の配達が続きます。押し続けて、まとまりごとに二倍の点数を積み上げましょう。",
@@ -35,11 +35,11 @@
         "フィーバーを完璧な瞬間まで取っておかないでください。フィーバーはボタンではなく、フィーバーでない間に届けた封筒から生まれます。6秒が終わるとゲージは空になり、そこからまた新しい封筒がゲージをためていきます。"
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "zh-Hant": {
       "title": "開啟狂熱時刻",
-      "summary": "送出十八封信，分揀台就會金光閃閃六秒——每一批都算雙倍分數。",
+      "summary": "在狂熱之外送出十八封信，分揀台就會明亮六秒——每一批都算雙倍分數。",
       "paragraphs": [
         "狂熱是一局中最忙碌的一段。不在狂熱時送出的每一封信都會累積計量條，累計到十八封時，分揀台就會亮起六秒，你送出的每一批都算雙倍分數。這是把沉穩的一局變成高分的最佳時機。",
         "重點在速度。狂熱期間信件來得更快，隊伍很快填滿，下一封接著來。持續出手，讓每一批都落在加倍的分數上。",
@@ -47,11 +47,11 @@
         "別把狂熱留到完美的時刻——它不是按鈕，而是從你不在狂熱時送出的信累積而來。六秒結束後計量條會清空，從那時起每封新送出的信又重新把它填起。"
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "es": {
       "title": "Abrir la fiebre",
-      "summary": "Entrega dieciocho cartas y el escritorio se acelera durante seis segundos dorados: cada lote vale el doble.",
+      "summary": "Entrega dieciocho cartas y el escritorio se acelera durante seis segundos brillantes: cada lote vale el doble.",
       "paragraphs": [
         "La fiebre es el tramo más ajetreado de la ronda. Un medidor se llena con cada carta que entregas mientras la fiebre está apagada; cuando llega a dieciocho, el escritorio se ilumina durante seis segundos y cada lote que envías vale el doble. Es la mejor ventana para convertir una ronda tranquila en una gran puntuación.",
         "La velocidad es la clave. Durante la fiebre las cartas llegan más rápido, así que la fila se llena enseguida y la siguiente entrega no para. Sigue tocando y deja que cada lote caiga en los puntos dobles.",
@@ -59,11 +59,11 @@
         "No guardes la fiebre para un momento perfecto: nace de las cartas que entregas con la fiebre apagada, no de un botón. El medidor se vacía al acabar los seis segundos, así que desde ahí cada carta nueva vuelve a llenarlo."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "pt-BR": {
       "title": "Abrir a febre",
-      "summary": "Entregue dezoito cartas e a mesa acelera por seis segundos dourados — cada lote vale o dobro.",
+      "summary": "Entregue dezoito cartas e a mesa acelera por seis segundos brilhantes — cada lote vale o dobro.",
       "paragraphs": [
         "A febre é o trecho mais agitado da rodada. Um medidor enche a cada carta entregue enquanto a febre está desligada; quando chega a dezoito, a mesa se acende por seis segundos e cada lote enviado vale o dobro. É a melhor janela para transformar uma rodada estável numa pontuação alta.",
         "A velocidade é o ponto. Durante a febre as cartas chegam mais rápido, então a fila enche logo e a próxima entrega não para. Continue tocando e deixe cada lote cair nos pontos dobrados.",
@@ -71,11 +71,11 @@
         "Não guarde a febre para um momento perfeito: ela nasce das cartas que você entrega com a febre desligada, não de um botão. O medidor esvazia quando os seis segundos acabam, então dali em diante cada carta nova volta a enchê-lo."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "fr": {
       "title": "Déclencher la Fièvre",
-      "summary": "Livrez dix-huit lettres et le bureau s’accélère pendant six secondes dorées — chaque lot vaut double.",
+      "summary": "Livrez dix-huit lettres et le bureau s’accélère pendant six secondes éclatantes — chaque lot vaut double.",
       "paragraphs": [
         "La fièvre est le moment le plus agité d’une manche. Une jauge se remplit à chaque lettre livrée tant que la fièvre est éteinte ; une fois dix-huit atteintes, le bureau s’illumine pendant six secondes et chaque lot envoyé vaut double. C’est la meilleure fenêtre pour transformer une manche régulière en gros score.",
         "La vitesse fait tout. Pendant la Fièvre, les lettres arrivent plus vite : la file se remplit aussitôt et la livraison suivante ne s’arrête pas. Continuez à tamponner et laissez chaque lot tomber sur les points doublés.",
@@ -83,11 +83,11 @@
         "Ne gardez pas la fièvre pour un moment parfait : elle naît des lettres livrées fièvre éteinte, pas d’un bouton. La jauge se vide à la fin des six secondes, et dès lors chaque nouvelle lettre se remet à la remplir."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "de": {
       "title": "Das Fieber öffnen",
-      "summary": "Liefere achtzehn Briefe aus, und der Tisch beschleunigt für sechs goldene Sekunden – jeder Stapel zählt doppelt.",
+      "summary": "Liefere achtzehn Briefe aus, und der Tisch beschleunigt für sechs helle Sekunden – jeder Stapel zählt doppelt.",
       "paragraphs": [
         "Das Fieber ist der geschäftigste Abschnitt einer Runde. Ein Balken füllt sich mit jedem Brief, den du zustellst, solange das Fieber aus ist; erreicht er achtzehn, leuchtet der Tisch sechs Sekunden lang auf und jeder gesendete Stapel zählt doppelt. Das ist das beste Fenster, um aus einer ruhigen Runde eine hohe Punktzahl zu machen.",
         "Die Geschwindigkeit ist der Punkt. Während des Fiebers kommen die Briefe schneller, die Schlange füllt sich rasch und die nächste Lieferung reißt nicht ab. Tippe weiter und lass jeden Stapel auf den doppelten Punkten landen.",
@@ -95,11 +95,11 @@
         "Spare das Fieber nicht für den perfekten Moment auf – es entsteht aus den Briefen, die du bei ausgeschaltetem Fieber zustellst, nicht aus einer Taste. Am Ende der sechs Sekunden leert sich der Balken, und von da an füllt ihn jeder neue Brief wieder."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "id": {
       "title": "Membuka Fever",
-      "summary": "Antarkan delapan belas surat dan meja melaju selama enam detik keemasan — setiap kelompok bernilai dobel.",
+      "summary": "Antarkan delapan belas surat dan meja melaju selama enam detik cerah — setiap kelompok bernilai dobel.",
       "paragraphs": [
         "Fever adalah bagian tersibuk dalam satu ronde. Meteran terisi setiap surat yang kamu antarkan selama Fever mati; begitu mencapai delapan belas, meja menyala selama enam detik dan setiap kelompok yang dikirim bernilai dobel. Inilah jendela terbaik untuk mengubah ronde yang tenang menjadi skor besar.",
         "Kecepatan adalah intinya. Selama Fever, surat datang lebih cepat, antrean cepat penuh, dan pengantaran berikutnya terus mengalir. Teruslah mengetuk dan biarkan tiap kelompok mendarat di poin yang digandakan.",
@@ -107,11 +107,11 @@
         "Jangan simpan Fever untuk momen yang sempurna — ia lahir dari surat yang kamu antarkan saat Fever mati, bukan dari tombol. Meteran kosong saat enam detik berakhir, jadi sejak itu setiap surat baru mengisinya lagi."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "th": {
       "title": "เปิดช่วงฟีเวอร์",
-      "summary": "ส่งจดหมายสิบแปดฉบับ แล้วโต๊ะจะเร่งความเร็วหกวินาทีทอง ทุกชุดได้คะแนนเป็นสองเท่า",
+      "summary": "ส่งจดหมายสิบแปดฉบับ แล้วโต๊ะจะเร่งความเร็วหกวินาทีสว่าง ทุกชุดได้คะแนนเป็นสองเท่า",
       "paragraphs": [
         "ฟีเวอร์คือช่วงที่วุ่นวายที่สุดของหนึ่งรอบ เกจจะเติมทุกครั้งที่คุณส่งจดหมายในขณะที่ฟีเวอร์ปิดอยู่ เมื่อครบสิบแปด โต๊ะจะสว่างขึ้นหกวินาที และทุกชุดที่ส่งได้คะแนนเป็นสองเท่า นี่คือจังหวะที่ดีที่สุดในการเปลี่ยนรอบที่นิ่งให้เป็นคะแนนก้อนใหญ่",
         "ความเร็วคือหัวใจ ระหว่างฟีเวอร์ จดหมายจะมาเร็วขึ้น คิวเต็มไว และการส่งถัดไปไม่หยุด แตะต่อไปเรื่อย ๆ และปล่อยให้ทุกชุดลงบนคะแนนที่ทวีคูณ",
@@ -119,11 +119,11 @@
         "อย่าเก็บฟีเวอร์ไว้รอจังหวะสมบูรณ์แบบ มันเกิดจากจดหมายที่คุณส่งไปแล้ว ไม่ใช่จากปุ่ม ส่งต่อไปเรื่อย ๆ อย่างสม่ำเสมอ แล้วมันจะเปิดเองหลายครั้งในหนึ่งรอบ"
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "vi": {
       "title": "Mở thời khắc Cao trào",
-      "summary": "Giao mười tám lá thư và mặt bàn sẽ tăng tốc trong sáu giây vàng — mọi lô đều được gấp đôi điểm.",
+      "summary": "Giao mười tám lá thư và mặt bàn sẽ tăng tốc trong sáu giây rực sáng — mọi lô đều được gấp đôi điểm.",
       "paragraphs": [
         "Cao trào là đoạn bận rộn nhất của một lượt. Thanh đo đầy lên theo mỗi lá thư bạn giao khi Cao trào tắt; khi đạt mười tám, mặt bàn sáng lên trong sáu giây và mọi lô bạn gửi đều được gấp đôi điểm. Đây là khoảng thời gian tốt nhất để biến một lượt điềm tĩnh thành điểm lớn.",
         "Tốc độ là điểm mấu chốt. Trong Cao trào, thư đến nhanh hơn nên hàng nhanh đầy và lượt giao kế tiếp không ngừng. Cứ chạm tiếp và để từng lô rơi vào số điểm đã nhân đôi.",
@@ -131,11 +131,11 @@
         "Đừng để dành Cao trào cho một thời điểm hoàn hảo — nó sinh ra từ những lá thư bạn giao khi Cao trào tắt, không phải từ một nút bấm. Thanh đo vơi đi khi sáu giây kết thúc, nên từ đó mỗi lá thư mới lại bắt đầu đầy dần."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     },
     "tr": {
       "title": "Ateşi açmak",
-      "summary": "On sekiz mektup teslim et, masa altı altın saniye boyunca hızlanır — her deste iki kat puan eder.",
+      "summary": "On sekiz mektup teslim et, masa altı parlak saniye boyunca hızlanır — her deste iki kat puan eder.",
       "paragraphs": [
         "Ateş, bir turun en yoğun bölümüdür. Ateş kapalıyken teslim ettiğin her mektupla bir gösterge dolar; on sekize ulaşınca masa altı saniye boyunca parlar ve gönderdiğin her deste iki kat puan eder. Sakin bir turu büyük bir puana çevirmenin en iyi penceresi budur.",
         "Asıl mesele hız. Ateş sürerken mektuplar daha hızlı gelir, sıra hemen dolar ve bir sonraki teslimat kesilmez. Dokunmaya devam et ve her destenin iki katına çıkmış puana oturmasına izin ver.",
@@ -143,7 +143,7 @@
         "Ateşi mükemmel ana saklama — o bir düğmeden değil, Ateş kapalıyken teslim ettiğin mektuplardan doğar. Altı saniye bitince gösterge boşalır; oradan itibaren gelen her yeni mektup onu yeniden doldurmaya başlar."
       ],
       "copy_review": "iris",
-      "copy_review_date": "2026-12-12"
+      "copy_review_date": "2026-12-17"
     }
   }
 }
