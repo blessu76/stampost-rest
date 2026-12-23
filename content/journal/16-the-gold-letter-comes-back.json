@@ -1,0 +1,149 @@
+{
+  "slug": "the-gold-letter-comes-back",
+  "editions": {
+    "en": {
+      "title": "When the gold letter returns",
+      "summary": "A gold letter wears no stamp and bends the rules. Spotting it early turns an awkward queue into a big opening.",
+      "paragraphs": [
+        "A gold letter wears no stamp, so it matches whichever stamp its batch goes out with. It turns up now and then during normal sorting, but no new gold letters arrive while Fever is running, so it is worth making the most of one when you see it.",
+        "A batch with a gold letter in it scores double. The bonus counts once, even if the batch holds two gold letters, and the combo and Fever multipliers then stack on top of it.",
+        "When a gold letter sits at the front, the first ordinary letter behind it decides which button to press, and the gold goes out with that batch. Only when every waiting letter is gold will any button clear the line — that is the one moment when no tap can be wrong.",
+        "The “Next” slot shows the next three letters on their way, gold ones included, so you can spot a gold letter before it joins the line. A tap sends only the matching run at the front, so a gold letter further back simply waits its turn — you cannot save a run for later."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ko": {
+      "title": "황금 편지가 다시 왔을 때",
+      "summary": "황금 편지는 도장이 없고 규칙을 휘어 줘요. 일찍 알아보면 어색한 줄이 큰 기회로 바뀌어요.",
+      "paragraphs": [
+        "황금 편지에는 도장이 없어서, 함께 나가는 묶음의 도장에 그대로 맞춰져요. 평소 분류 중에는 가끔 섞여 오지만 피버 동안에는 새 황금 편지가 오지 않으니, 보이면 잘 살려 보세요.",
+        "황금 편지가 든 묶음은 점수가 두 배예요. 한 묶음에 황금 편지가 두 장 있어도 두 배는 한 번만 붙고, 그 위에 콤보와 피버 배수가 곱해져요.",
+        "황금 편지가 맨 앞에 있으면 그 뒤의 첫 일반 봉투가 누를 버튼을 정하고, 황금 편지는 그 묶음과 함께 나가요. 대기 중인 봉투가 전부 황금 편지일 때만 아무 버튼이나 눌러 줄을 비울 수 있어요. 그때만큼은 잘못 누를 일이 없어요.",
+        "“다음” 칸은 곧 들어올 봉투 세 장을 보여 줘요. 황금 편지도 여기서 미리 보여요. 누르면 맨 앞에서 이어진 같은 도장 묶음만 나가니, 뒤쪽의 황금 편지는 자기 차례를 기다려요. 같은 도장 줄을 모아 두었다가 나중에 보낼 수는 없어요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ja": {
+      "title": "金の手紙が戻ってきたとき",
+      "summary": "金の手紙はスタンプを持たず、ルールを曲げます。早く見つければ、ぎこちない列が大きな好機に変わります。",
+      "paragraphs": [
+        "金の手紙にはスタンプがないので、一緒に送るまとまりのスタンプにそのまま合います。ふだんの仕分け中にときどき混ざって届きますが、フィーバー中は新しい金の手紙は届かないので、見つけたら上手に生かしましょう。",
+        "金の手紙が入ったまとまりは得点が二倍になります。一つのまとまりに金の手紙が二通あっても二倍は一回だけで、その上にコンボとフィーバーの倍率が掛かります。",
+        "金の手紙が先頭にあるときは、その後ろの最初の普通の封筒が押すボタンを決め、金の手紙はそのまとまりと一緒に出ていきます。待っている封筒が全部金の手紙のときだけ、どのボタンでも列を空にでき、その瞬間だけは押し間違いがありません。",
+        "「次の手紙」欄には、これから届く三通が金の手紙も含めて表示されるので、列に入る前に金の手紙を見つけられます。タップで送られるのは先頭から続く同じスタンプのまとまりだけなので、後ろのほうの金の手紙は自分の番を待ちます。まとまりを取っておいて後で送ることはできません。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "zh-Hant": {
+      "title": "當金色信件回來時",
+      "summary": "金色信件不帶印章，能稍微打破規則。早一步發現它，就能把彆扭的隊伍變成大好機會。",
+      "paragraphs": [
+        "金色信件沒有印章，所以會配合和它一起送出的那一批的印章。平常分揀時偶爾會混進來，但狂熱時段不會再來新的金色信件，看到時就好好把握。",
+        "含有金色信件的一批分數加倍。就算同一批裡有兩封金色信件，也只加倍一次，之後再乘上連擊和狂熱的倍率。",
+        "金色信件排在最前面時，由它後面第一封普通信件決定要按哪個按鈕，金色信件會跟著那一批一起送出。只有當排隊的信全都是金色信件時，按任何按鈕都能清空隊伍——只有那一刻不可能按錯。",
+        "「下一批」欄會顯示接下來的三封信，金色信件也包含在內，所以在它進隊前就能看到。一次輕觸只會送出最前面連在一起、印章相同的那一批，排在後面的金色信件就等著輪到自己。你沒辦法把一批留到之後再送。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "es": {
+      "title": "Cuando vuelve la carta dorada",
+      "summary": "Una carta dorada no lleva sello y dobla las reglas. Descubrirla pronto convierte una fila incómoda en una gran ocasión.",
+      "paragraphs": [
+        "Una carta dorada no lleva sello, así que encaja con el sello del lote con el que sale. Aparece de vez en cuando durante la clasificación normal, pero mientras dura la fiebre no llegan cartas doradas nuevas, así que conviene aprovecharla cuando la veas.",
+        "Un lote con una carta dorada puntúa el doble. Ese extra cuenta una sola vez, aunque el lote lleve dos cartas doradas, y después se aplican encima los multiplicadores de combo y de fiebre.",
+        "Si una carta dorada está al frente, la primera carta normal que va detrás decide qué botón pulsar, y la dorada sale con ese lote. Solo cuando todas las cartas en espera son doradas cualquier botón vacía la fila: es el único momento en que ningún toque puede fallar.",
+        "La casilla «Siguiente» muestra las tres próximas cartas, doradas incluidas, así que puedes ver venir una carta dorada antes de que entre en la fila. Un toque solo envía el tramo que coincide al frente, así que una carta dorada más atrás simplemente espera su turno: no puedes guardar un tramo para después."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "pt-BR": {
+      "title": "Quando a carta dourada volta",
+      "summary": "Uma carta dourada não leva carimbo e flexibiliza as regras. Notá-la cedo transforma uma fila complicada numa grande oportunidade.",
+      "paragraphs": [
+        "Uma carta dourada não leva carimbo, então combina com o carimbo do lote com que sai. Ela aparece de vez em quando na triagem normal, mas nenhuma carta dourada nova chega enquanto a febre está ativa, então vale aproveitar quando você a vir.",
+        "Um lote com uma carta dourada vale o dobro. Esse bônus conta uma vez só, mesmo que o lote tenha duas cartas douradas, e depois os multiplicadores de combo e de febre se aplicam por cima.",
+        "Quando uma carta dourada está na frente, a primeira carta comum logo atrás decide qual botão tocar, e a dourada sai junto com esse lote. Só quando todas as cartas na fila são douradas qualquer botão esvazia a fila — é o único momento em que nenhum toque pode errar.",
+        "O espaço «A seguir» mostra as próximas três cartas, douradas inclusive, então dá para ver uma carta dourada chegando antes de ela entrar na fila. Um toque envia só a sequência que combina na frente, então uma carta dourada mais atrás apenas espera a vez dela — não dá para guardar uma sequência para depois."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "fr": {
+      "title": "Quand la lettre dorée revient",
+      "summary": "Une lettre dorée ne porte aucun tampon et plie les règles. La repérer tôt transforme une file bancale en belle ouverture.",
+      "paragraphs": [
+        "Une lettre dorée ne porte aucun tampon : elle s’accorde avec le tampon du lot avec lequel elle part. Elle apparaît de temps en temps pendant le tri normal, mais aucune nouvelle lettre dorée n’arrive pendant la Fièvre ; mieux vaut donc en profiter quand vous en voyez une.",
+        "Un lot qui contient une lettre dorée rapporte le double. Ce bonus ne compte qu’une fois, même si le lot contient deux lettres dorées, et les multiplicateurs de combo et de Fièvre s’appliquent ensuite par-dessus.",
+        "Quand une lettre dorée est en tête, c’est la première lettre ordinaire derrière elle qui décide du bouton à toucher, et la lettre dorée part avec ce lot. Ce n’est que lorsque toutes les lettres en attente sont dorées que n’importe quel bouton vide la file : c’est le seul moment où aucun geste ne peut être faux.",
+        "La case « À suivre » montre les trois prochaines lettres, dorées comprises : vous pouvez donc repérer une lettre dorée avant qu’elle rejoigne la file. Un geste n’envoie que la série assortie en tête de file ; une lettre dorée plus loin attend donc simplement son tour. Impossible de garder une série pour plus tard."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "de": {
+      "title": "Wenn der goldene Brief zurückkommt",
+      "summary": "Ein goldener Brief trägt keinen Stempel und beugt die Regeln. Wer ihn früh entdeckt, macht aus einer sperrigen Schlange eine große Chance.",
+      "paragraphs": [
+        "Ein goldener Brief trägt keinen Stempel und passt deshalb zum Stempel des Stapels, mit dem er hinausgeht. Er taucht beim normalen Sortieren ab und zu auf, aber während des Fiebers kommen keine neuen goldenen Briefe – nutze ihn also gut, wenn du einen siehst.",
+        "Ein Stapel mit einem goldenen Brief zählt doppelt. Der Bonus gilt nur einmal, auch wenn zwei goldene Briefe im Stapel liegen, und die Kombo- und Fieber-Multiplikatoren kommen danach obendrauf.",
+        "Liegt ein goldener Brief vorn, entscheidet der erste normale Brief dahinter, welche Taste du drückst, und der goldene geht mit diesem Stapel hinaus. Nur wenn alle wartenden Briefe golden sind, leert jede Taste die Schlange – der einzige Moment, in dem kein Tippen falsch sein kann.",
+        "Das Feld „Als Nächstes“ zeigt die nächsten drei Briefe, goldene eingeschlossen, sodass du einen goldenen Brief schon siehst, bevor er sich anstellt. Ein Tippen schickt nur die passende Reihe ganz vorn ab, ein goldener Brief weiter hinten wartet also einfach, bis er dran ist. Eine Reihe für später aufheben kannst du nicht."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "id": {
+      "title": "Saat surat emas kembali",
+      "summary": "Surat emas tidak memakai stempel dan membengkokkan aturan. Menyadarinya lebih awal mengubah antrean yang canggung menjadi peluang besar.",
+      "paragraphs": [
+        "Surat emas tidak memakai stempel, jadi ia cocok dengan stempel kelompok yang terkirim bersamanya. Ia muncul sesekali saat menyortir biasa, tetapi tidak ada surat emas baru yang datang selama Fever, jadi manfaatkan sebaik-baiknya saat kamu melihatnya.",
+        "Kelompok yang berisi surat emas mendapat skor dua kali lipat. Bonus ini hanya dihitung sekali, meski ada dua surat emas dalam satu kelompok, lalu pengali kombo dan Fever berlaku di atasnya.",
+        "Saat surat emas ada di depan, surat biasa pertama di belakangnya yang menentukan tombol mana yang ditekan, dan surat emas ikut terkirim bersama kelompok itu. Hanya saat semua surat yang menunggu adalah surat emas, tombol apa pun bisa mengosongkan antrean — satu-satunya saat tidak ada ketukan yang bisa salah.",
+        "Kotak “Berikutnya” menampilkan tiga surat berikutnya, termasuk surat emas, jadi kamu bisa melihatnya sebelum masuk antrean. Satu ketukan hanya mengirim deretan yang cocok di paling depan, jadi surat emas yang lebih di belakang cukup menunggu gilirannya — kamu tidak bisa menyimpan deretan untuk nanti."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "th": {
+      "title": "เมื่อจดหมายทองกลับมา",
+      "summary": "จดหมายทองไม่ติดตราและดัดกฎสักหน่อย ถ้าสังเกตเห็นแต่เนิ่น ๆ คิวที่ดูติดขัดจะกลายเป็นโอกาสใหญ่",
+      "paragraphs": [
+        "จดหมายทองไม่มีตรา จึงเข้ากับตราของชุดที่ถูกส่งไปพร้อมกัน มันโผล่มาเป็นครั้งคราวระหว่างการคัดแยกปกติ แต่ระหว่างฟีเวอร์จะไม่มีจดหมายทองฉบับใหม่เข้ามา เห็นเมื่อไรก็ใช้ให้คุ้ม",
+        "ชุดที่มีจดหมายทองอยู่ด้วยได้คะแนนสองเท่า โบนัสนี้นับครั้งเดียว แม้ในชุดจะมีจดหมายทองสองฉบับ จากนั้นตัวคูณคอมโบและฟีเวอร์จึงคูณทับอีกที",
+        "เมื่อจดหมายทองอยู่หน้าสุด จดหมายธรรมดาฉบับแรกที่อยู่ข้างหลังจะเป็นตัวกำหนดว่าต้องกดปุ่มไหน และจดหมายทองจะออกไปพร้อมชุดนั้น มีแค่ตอนที่จดหมายที่รออยู่เป็นจดหมายทองทั้งหมดเท่านั้นที่ปุ่มไหนก็เคลียร์คิวได้ เป็นช่วงเดียวที่ไม่มีทางกดผิด",
+        "ช่อง “ถัดไป” แสดงจดหมายสามฉบับที่กำลังจะมา รวมถึงจดหมายทองด้วย คุณจึงเห็นจดหมายทองได้ก่อนที่มันจะเข้าคิว การแตะหนึ่งครั้งส่งเฉพาะชุดที่ตรงกันซึ่งอยู่หน้าสุด จดหมายทองที่อยู่ลึกเข้าไปจึงต้องรอถึงตาของมัน คุณเก็บชุดไว้ส่งทีหลังไม่ได้"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "vi": {
+      "title": "Khi lá thư vàng trở lại",
+      "summary": "Thư vàng không mang con dấu nào và bẻ cong luật chơi. Nhận ra sớm sẽ biến một hàng chờ khó xử thành một cơ hội lớn.",
+      "paragraphs": [
+        "Thư vàng không mang con dấu nào, nên nó hợp với con dấu của lô được gửi đi cùng. Thỉnh thoảng nó xuất hiện khi phân loại bình thường, nhưng trong lúc Cao trào sẽ không có thư vàng mới nào đến, nên hãy tận dụng khi bạn thấy nó.",
+        "Lô có thư vàng được gấp đôi điểm. Phần thưởng này chỉ tính một lần, kể cả khi lô có hai lá thư vàng, rồi hệ số combo và Cao trào mới nhân thêm lên trên.",
+        "Khi thư vàng nằm ở đầu hàng, lá thư thường đầu tiên phía sau nó sẽ quyết định nút cần chạm, và thư vàng đi cùng lô đó. Chỉ khi mọi lá đang chờ đều là thư vàng thì nút nào cũng dọn được hàng — đó là lúc duy nhất không có cú chạm nào sai.",
+        "Ô “Tiếp theo” cho thấy ba lá thư sắp đến, kể cả thư vàng, nên bạn có thể nhận ra thư vàng trước khi nó vào hàng. Mỗi cú chạm chỉ gửi đi dãy cùng con dấu ở đầu hàng, nên thư vàng nằm phía sau chỉ việc chờ đến lượt — bạn không thể giữ một dãy lại để gửi sau."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "tr": {
+      "title": "Altın mektup geri geldiğinde",
+      "summary": "Altın mektup damga taşımaz ve kuralları esnetir. Onu erken fark etmek, tuhaf bir sırayı büyük bir fırsata çevirir.",
+      "paragraphs": [
+        "Altın mektubun damgası yoktur; bu yüzden birlikte gönderildiği destenin damgasına uyar. Normal ayıklama sırasında arada bir gelir, ama Ateş sürerken yeni altın mektup gelmez; gördüğünde onu iyi değerlendir.",
+        "İçinde altın mektup olan bir deste iki kat puan getirir. Bu bonus, destede iki altın mektup olsa bile bir kez sayılır; kombo ve Ateş çarpanları ise bunun üstüne uygulanır.",
+        "Altın mektup en öndeyse, arkasındaki ilk sıradan mektup hangi düğmeye basılacağını belirler ve altın mektup o desteyle birlikte gider. Bekleyen mektupların hepsi altınsa ancak o zaman her düğme sırayı boşaltır — yanlış dokunuşun mümkün olmadığı tek an budur.",
+        "“Sıradaki” kutusu, altın olanlar dahil gelecek üç mektubu gösterir; böylece altın mektubu sıraya girmeden görebilirsin. Bir dokunuş yalnızca en öndeki eşleşen diziyi gönderir; arkada kalan altın mektup da sırasını bekler. Bir diziyi sonraya saklayamazsın."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    }
+  }
+}

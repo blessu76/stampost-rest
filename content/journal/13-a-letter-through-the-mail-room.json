@@ -1,0 +1,149 @@
+{
+  "slug": "a-letter-through-the-mail-room",
+  "editions": {
+    "en": {
+      "title": "Follow one letter through the mail room",
+      "summary": "Pick any envelope and watch the short trip it makes. Knowing the journey makes every tap feel less like guessing.",
+      "paragraphs": [
+        "A letter's trip is short and always the same. New envelopes join an empty slot at the back of the queue and work their way toward the front, settling into the place where the row of stamp buttons can send them.",
+        "A letter never stops to wait for you. Envelopes keep sliding in on their own — about every 1.45 seconds at first, then 1.12, then 0.9 as the round speeds up — so the queue fills whether or not you tap. Outside Fever, let it reach six waiting letters and the next arrival ends the round, and let three and a half seconds pass with mail sitting there and your combo lapses.",
+        "A tap sends the front letter and the matching letters right behind it as one batch. Those envelopes leave the desk together, and the queue slides forward to fill the gap.",
+        "Then the next letter takes its place and the trip starts again. A round is just this little journey repeated, letter after letter, until the clock runs out. Once you can picture it, the desk stops feeling busy and starts feeling predictable."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ko": {
+      "title": "한 봉투가 우편실을 지나는 길",
+      "summary": "아무 봉투 하나를 골라 그 짧은 여정을 따라가 봐요. 길을 아니까 누를 때마다 어림짐작하는 느낌이 줄어요.",
+      "paragraphs": [
+        "봉투의 여정은 짧고 늘 같아요. 새 봉투는 대기줄의 빈 끝자리로 들어와 맨 앞자리를 향해 나아가고, 도장 버튼 줄이 보낼 수 있는 자리에 닿아요.",
+        "봉투는 멈춰서 기다려 주지 않아요. 새 봉투가 알아서 계속 들어와요. 처음엔 약 1.45초마다, 그다음 1.12초, 판이 빨라지면 0.9초마다 들어와요. 그래서 누르든 누르지 않든 줄은 차요. 피버가 아닐 때 여섯 장이 대기한 채 다음 봉투가 오면 판이 끝나고, 봉투가 남아 있는 채 3.5초가 지나면 콤보가 끊겨요.",
+        "한 번 누르면 맨 앞 봉투와 그 바로 뒤에 이어진 같은 도장 봉투가 한 묶음으로 찍혀요. 그 봉투들이 함께 분류대를 떠나고, 줄이 앞으로 밀려 빈자리를 메워요.",
+        "그러면 다음 봉투가 그 자리를 이어받고 여정이 다시 시작돼요. 한 판은 이 작은 여정이 봉투 하나하나 이어지다 시계가 다 될 때까지 반복되는 것뿐이에요. 그림이 그려지면 분류대는 분주한 곳이 아니라 예측 가능한 곳이 돼요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ja": {
+      "title": "一通の封筒が郵便室を通る道",
+      "summary": "好きな封筒を一通選んで、その短い旅を追ってみましょう。道のりが分かれば、押すたびに当てずっぽうの感じが減ります。",
+      "paragraphs": [
+        "封筒の旅は短く、いつも同じです。新しい封筒は列の空いた端の席に加わり、先頭へ向かって進み、スタンプボタンの列が送れる位置に落ち着きます。",
+        "封筒はあなたを待ちません。封筒は勝手に次々と入ってきます。最初は約1.45秒ごと、次に1.12秒、ラウンドが速まると0.9秒ごとです。だから押しても押さなくても列は埋まります。フィーバー中でなければ、六通が待つところへ次の封筒が来ればラウンドは終わり、封筒が残ったまま3.5秒が過ぎるとコンボが切れます。",
+        "一度押すと、先頭の封筒とそのすぐ後ろに続く同じスタンプの封筒が一束として送られます。それらは一緒に台を離れ、列が前へ詰まって空いた場所を埋めます。",
+        "すると次の封筒がその場所を引き継ぎ、旅がまた始まります。一ラウンドは、この小さな旅が封筒ごとに続き、時計が尽きるまで繰り返されるだけです。絵が浮かべば、台は慌ただしい場所ではなく、読める場所になります。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "zh-Hant": {
+      "title": "跟著一封信走過郵件室",
+      "summary": "隨便挑一個信封，看它走完那趟短短的路。熟悉了旅程，每次出手就不那麼像在猜。",
+      "paragraphs": [
+        "一封信的旅程很短，而且永遠一樣。新信封會加進隊伍空著的那一端，再一路往最前端推進，最後落在那排印章按鈕送得出去的位置。",
+        "信件從不等你。信封會自己一封封滑進來——開頭大約每 1.45 秒一封，接著 1.12 秒，局勢加快後是 0.9 秒——所以不管你有沒有按，隊伍都會填滿。不在狂熱時段時，等到六封在排隊、下一封又到，這一局就結束；信件留在台上超過 3.5 秒沒出手，連擊就會斷。",
+        "按一下，就送走隊首那封信，連同緊接在它後面、同一種印章的信件合成一批。它們一起離開台面，隊伍往前滑動補上空缺。",
+        "接著下一封接替它的位置，旅程重新開始。一局不過是這趟小旅程一封接一封地重複，直到時間用盡。當你腦中有了這幅畫面，台面就不再忙碌，而變得可以預料。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "es": {
+      "title": "Sigue una carta por la sala de correo",
+      "summary": "Elige cualquier sobre y observa su corto viaje. Conocer el trayecto hace que cada toque se sienta menos como adivinar.",
+      "paragraphs": [
+        "El viaje de una carta es corto y siempre igual. Las cartas nuevas entran en el hueco libre al final de la fila y avanzan hacia el frente, hasta asentarse en el lugar desde el que la fila de botones de sello puede enviarlas.",
+        "Una carta nunca se detiene a esperarte. Los sobres siguen entrando solos — más o menos cada 1,45 segundos al principio, luego 1,12 y después 0,9 cuando la partida se acelera — así que la fila se llena toques o no toques. Fuera de la fiebre, si llega a seis cartas esperando y entra otra, la partida termina; y si dejas pasar tres segundos y medio con correo sobre la mesa, tu combo se corta.",
+        "Un toque envía la carta del frente junto con las del mismo sello justo detrás de ella, como un solo lote. Esos sobres salen juntos de la mesa y la fila avanza para llenar el hueco.",
+        "Luego la siguiente carta toma su lugar y el viaje empieza otra vez. Una partida es solo este pequeño viaje repetido, carta tras carta, hasta que se acaba el tiempo. Cuando puedes imaginarlo, la mesa deja de sentirse ajetreada y empieza a sentirse predecible."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "pt-BR": {
+      "title": "Siga uma carta pela sala de correio",
+      "summary": "Escolha qualquer envelope e acompanhe sua curta viagem. Conhecer o trajeto faz cada toque parecer menos um chute.",
+      "paragraphs": [
+        "A viagem de uma carta é curta e sempre igual. As cartas novas entram no espaço vazio no fim da fila e avançam rumo à frente até se acomodarem no lugar de onde a fileira de botões de carimbo pode enviá-las.",
+        "Uma carta nunca fica parada esperando por você. Os envelopes continuam entrando sozinhos — mais ou menos a cada 1,45 segundo no começo, depois 1,12 e então 0,9 quando a rodada acelera — então a fila enche quer você toque ou não. Fora da febre, se chegar a seis cartas esperando e outra entrar, a rodada acaba; e se três segundos e meio passarem com correio na mesa, seu combo se quebra.",
+        "Um toque envia a carta da frente junto com as do mesmo carimbo logo atrás dela, como um só lote. Esses envelopes saem juntos da mesa e a fila avança para preencher o espaço.",
+        "Então a próxima carta toma o lugar e a viagem recomeça. Uma rodada é só essa pequena viagem repetida, carta após carta, até o tempo acabar. Quando você consegue imaginar isso, a mesa deixa de parecer movimentada e começa a parecer previsível."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "fr": {
+      "title": "Suivez une lettre dans la salle de tri",
+      "summary": "Choisissez n’importe quelle enveloppe et suivez son court trajet. Connaître le parcours rend chaque geste moins hasardeux.",
+      "paragraphs": [
+        "Le trajet d’une lettre est court et toujours le même. Les nouvelles enveloppes rejoignent la place libre au bout de la file et avancent vers l’avant, jusqu’à se poser à l’endroit d’où la rangée de boutons de tampon peut les envoyer.",
+        "Une lettre ne s’arrête jamais pour vous attendre. Les enveloppes continuent d’entrer toutes seules — environ toutes les 1,45 seconde au début, puis 1,12, puis 0,9 quand la manche accélère — si bien que la file se remplit, que vous touchiez ou non. Hors Fièvre, s’il y a six lettres en attente et qu’une autre arrive, la manche se termine ; et si trois secondes et demie passent avec du courrier sur le bureau, votre combo se brise.",
+        "Un geste envoie la lettre de tête avec celles du même tampon juste derrière elle, en un seul lot. Ces enveloppes quittent le bureau ensemble, et la file avance pour combler le vide.",
+        "Puis la lettre suivante prend sa place et le trajet recommence. Une manche n’est que ce petit trajet répété, lettre après lettre, jusqu’à ce que le temps s’épuise. Une fois l’image en tête, le bureau cesse de sembler agité et devient prévisible."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "de": {
+      "title": "Begleite einen Brief durch den Postraum",
+      "summary": "Nimm irgendeinen Umschlag und verfolge seine kurze Reise. Wer den Weg kennt, tippt weniger ins Blaue.",
+      "paragraphs": [
+        "Die Reise eines Briefes ist kurz und immer gleich. Neue Umschläge rücken auf den freien Platz am Ende der Schlange und wandern nach vorn, bis sie an der Stelle liegen, von der aus die Reihe der Stempeltasten sie abschicken kann.",
+        "Ein Brief hält nie an, um auf dich zu warten. Die Umschläge rutschen von selbst weiter herein – anfangs etwa alle 1,45 Sekunden, dann 1,12, dann 0,9, wenn die Runde schneller wird – die Schlange füllt sich also, ob du tippst oder nicht. Warten außerhalb des Fiebers sechs Briefe und es kommt noch einer, endet die Runde; und lässt du dreieinhalb Sekunden mit Post auf dem Tisch verstreichen, bricht deine Kombo.",
+        "Ein Tipp schickt den vordersten Brief samt der gleich gestempelten Briefe direkt dahinter als einen Stapel los. Diese Umschläge verlassen den Tisch zusammen, und die Schlange rückt nach, um die Lücke zu füllen.",
+        "Dann nimmt der nächste Brief seinen Platz ein, und die Reise beginnt von vorn. Eine Runde ist nur diese kleine Reise, Brief für Brief wiederholt, bis die Zeit abläuft. Wer sie sich vorstellen kann, erlebt den Tisch nicht mehr als geschäftig, sondern als berechenbar."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "id": {
+      "title": "Ikuti satu surat melewati ruang pos",
+      "summary": "Pilih amplop mana saja dan ikuti perjalanan singkatnya. Mengenal jalurnya membuat setiap ketukan terasa bukan sekadar menebak.",
+      "paragraphs": [
+        "Perjalanan sebuah surat itu singkat dan selalu sama. Amplop baru masuk ke celah kosong di ujung antrean lalu bergerak maju ke depan, sampai menetap di tempat yang bisa dijangkau barisan tombol stempel.",
+        "Sebuah surat tidak pernah berhenti menunggumu. Amplop terus masuk sendiri — kira-kira setiap 1,45 detik di awal, lalu 1,12, lalu 0,9 saat ronde makin cepat — jadi antrean terisi entah kamu mengetuk atau tidak. Di luar Fever, kalau sampai enam surat menunggu lalu satu lagi datang, ronde berakhir; dan kalau tiga setengah detik berlalu dengan surat masih di meja, kombomu putus.",
+        "Satu ketukan mengirim surat terdepan bersama surat berstempel sama yang berbaris tepat di belakangnya sebagai satu kelompok. Amplop itu meninggalkan meja bersama-sama, dan antrean bergeser maju mengisi celahnya.",
+        "Lalu surat berikutnya mengambil tempatnya dan perjalanan dimulai lagi. Satu ronde hanyalah perjalanan kecil ini yang diulang, surat demi surat, sampai waktu habis. Begitu kamu bisa membayangkannya, meja berhenti terasa sibuk dan mulai terasa bisa diduga."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "th": {
+      "title": "ตามจดหมายหนึ่งฉบับผ่านห้องไปรษณีย์",
+      "summary": "เลือกซองสักใบแล้วดูการเดินทางสั้น ๆ ของมัน เมื่อรู้เส้นทาง การแตะแต่ละครั้งก็ไม่เหมือนเดาสุ่มอีกต่อไป",
+      "paragraphs": [
+        "การเดินทางของจดหมายนั้นสั้นและเหมือนเดิมเสมอ ซองใหม่จะเข้าช่องว่างที่ปลายแถว แล้วค่อย ๆ เคลื่อนไปข้างหน้าจนเข้าที่ตรงที่แถวปุ่มตราประทับส่งมันได้",
+        "จดหมายไม่เคยหยุดรอคุณ ซองยังคงเลื่อนเข้ามาเองเรื่อย ๆ ราวทุก 1.45 วินาทีตอนเริ่มต้น ต่อมา 1.12 แล้วก็ 0.9 เมื่อรอบเร็วขึ้น คิวจึงเต็มไม่ว่าคุณจะแตะหรือไม่ นอกช่วงฟีเวอร์ ถ้ามีจดหมายรออยู่หกฉบับแล้วมีอีกฉบับเข้ามา รอบจะจบ และถ้าปล่อยให้จดหมายค้างอยู่บนโต๊ะสามวินาทีครึ่ง คอมโบของคุณจะขาด",
+        "การแตะหนึ่งครั้งส่งจดหมายหัวแถวพร้อมจดหมายตราเดียวกันที่เรียงต่อกันอยู่ข้างหลังเป็นชุดเดียว ซองเหล่านั้นออกจากโต๊ะพร้อมกัน แล้วแถวก็เลื่อนขึ้นมาเติมช่องว่าง",
+        "จากนั้นซองถัดไปก็เข้ารับตำแหน่งและเริ่มการเดินทางอีกครั้ง หนึ่งรอบก็แค่การเดินทางเล็ก ๆ นี้ที่ทำซ้ำ ซองแล้วซองเล่า จนเวลาในรอบหมด เมื่อจินตนาการเห็นภาพ โต๊ะจะไม่รู้สึกวุ่นวายอีกต่อไป แต่คาดเดาได้"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "vi": {
+      "title": "Theo một lá thư qua phòng bưu chính",
+      "summary": "Chọn bất kỳ phong bì nào và ngắm chặng đường ngắn của nó. Hiểu hành trình khiến mỗi cú chạm bớt giống như đoán mò.",
+      "paragraphs": [
+        "Hành trình của một lá thư ngắn và luôn giống nhau. Phong bì mới vào ô trống ở cuối hàng rồi tiến dần lên đầu, cho tới khi nằm ở chỗ mà hàng nút con dấu có thể gửi chúng đi.",
+        "Một lá thư không bao giờ dừng lại chờ bạn. Phong bì cứ tự trượt vào — khoảng mỗi 1,45 giây lúc đầu, rồi 1,12, rồi 0,9 khi lượt chơi nhanh dần — nên hàng vẫn cứ đầy dần dù bạn có chạm hay không. Ngoài lúc Cao trào, nếu có sáu lá đang chờ mà thêm một lá nữa vào, lượt chơi kết thúc; và nếu để ba giây rưỡi trôi qua mà thư còn nằm trên bàn, combo của bạn đứt.",
+        "Một cú chạm gửi lá đầu hàng cùng những lá cùng con dấu xếp ngay sau nó thành một lô. Những phong bì ấy rời bàn cùng nhau, và hàng trượt lên lấp chỗ trống.",
+        "Rồi lá kế tiếp thế chỗ và hành trình lại bắt đầu. Một lượt chơi chỉ là chuyến đi nhỏ này lặp lại, hết lá này đến lá khác, cho tới khi hết giờ. Khi hình dung được nó, mặt bàn không còn bận rộn nữa mà trở nên dễ đoán."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "tr": {
+      "title": "Bir mektubu posta odasında izle",
+      "summary": "Herhangi bir zarfı seç ve kısa yolculuğunu izle. Yolculuğu bilmek her dokunuşu tahminden uzaklaştırır.",
+      "paragraphs": [
+        "Bir mektubun yolculuğu kısa ve hep aynıdır. Yeni zarflar sıranın boş ucundaki yere katılır ve öne doğru ilerler, ta ki damga düğmesi sırasının onları gönderebileceği yere yerleşene kadar.",
+        "Bir mektup seni beklemek için asla durmaz. Zarflar kendi kendine gelmeye devam eder — başta yaklaşık her 1,45 saniyede, sonra 1,12, tur hızlandıkça 0,9 saniyede — yani dokunsan da dokunmasan da sıra dolar. Ateş dışındayken bekleyen altı mektup varken bir yenisi gelirse tur biter; ve masa üzerinde mektup varken üç buçuk saniye geçerse kombon kopar.",
+        "Bir dokunuş, öndeki mektubu hemen arkasında dizilmiş aynı damgalı mektuplarla birlikte tek deste olarak gönderir. O zarflar masadan birlikte ayrılır ve sıra boşluğu doldurmak için ilerler.",
+        "Sonra sıradaki mektup onun yerini alır ve yolculuk yeniden başlar. Bir tur, süre bitene kadar mektup mektup tekrarlanan bu küçük yolculuktan ibarettir. Resmi gözünde canlandırdığında masa telaşlı değil, öngörülebilir gelmeye başlar."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    }
+  }
+}
